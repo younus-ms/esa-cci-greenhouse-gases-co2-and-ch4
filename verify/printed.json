@@ -1,0 +1,1028 @@
+{
+ "analyses": [
+  {
+   "id": "an-1",
+   "title": "1. Annual mean carbon dioxide (XCO2) over Egypt, 2003",
+   "fig": "Indicator: annual mean column carbon dioxide (XCO2) · Place: Egypt (6 grid cells of 5°×5°) · Year: 2003 · Value: 374.85 ppm from 11 monthly means and 60 valid cell-months.",
+   "formula": "μ = Σ(xᵢ·cos φᵢ)/Σ(cos φᵢ) over valid cells = 374.85 ppm; 11 of 12 months have data, 60 valid cell-months in the year.",
+   "concl": "The 2003 mean over Egypt was 374.85 ppm, +0.27 ppm (+0.07%) above the global mean for the same year (374.58 ppm); that gap is not larger than the median retrieval standard error (0.68 ppm)."
+  },
+  {
+   "id": "an-2",
+   "title": "2. Annual mean carbon dioxide (XCO2) over Egypt, 2006",
+   "fig": "Indicator: annual mean column carbon dioxide (XCO2) · Place: Egypt (6 grid cells of 5°×5°) · Year: 2006 · Value: 380.36 ppm from 12 monthly means and 63 valid cell-months.",
+   "formula": "μ = Σ(xᵢ·cos φᵢ)/Σ(cos φᵢ) over valid cells = 380.36 ppm; 12 of 12 months have data, 63 valid cell-months in the year.",
+   "concl": "The 2006 mean over Egypt was 380.36 ppm, +0.22 ppm (+0.06%) above the global mean for the same year (380.14 ppm); that gap is not larger than the median retrieval standard error (0.68 ppm)."
+  },
+  {
+   "id": "an-3",
+   "title": "3. Annual mean carbon dioxide (XCO2) over Egypt, 2009",
+   "fig": "Indicator: annual mean column carbon dioxide (XCO2) · Place: Egypt (6 grid cells of 5°×5°) · Year: 2009 · Value: 386.89 ppm from 12 monthly means and 70 valid cell-months.",
+   "formula": "μ = Σ(xᵢ·cos φᵢ)/Σ(cos φᵢ) over valid cells = 386.89 ppm; 12 of 12 months have data, 70 valid cell-months in the year.",
+   "concl": "The 2009 mean over Egypt was 386.89 ppm, +0.82 ppm (+0.21%) above the global mean for the same year (386.06 ppm); that gap is larger than the median retrieval standard error (0.68 ppm)."
+  },
+  {
+   "id": "an-4",
+   "title": "4. Annual mean carbon dioxide (XCO2) over Egypt, 2010",
+   "fig": "Indicator: annual mean column carbon dioxide (XCO2) · Place: Egypt (6 grid cells of 5°×5°) · Year: 2010 · Value: 389.58 ppm from 12 monthly means and 70 valid cell-months.",
+   "formula": "μ = Σ(xᵢ·cos φᵢ)/Σ(cos φᵢ) over valid cells = 389.58 ppm; 12 of 12 months have data, 70 valid cell-months in the year.",
+   "concl": "The 2010 mean over Egypt was 389.58 ppm, +1.32 ppm (+0.34%) above the global mean for the same year (388.26 ppm); that gap is larger than the median retrieval standard error (0.68 ppm)."
+  },
+  {
+   "id": "an-5",
+   "title": "5. Annual mean carbon dioxide (XCO2) over Egypt, 2012",
+   "fig": "Indicator: annual mean column carbon dioxide (XCO2) · Place: Egypt (6 grid cells of 5°×5°) · Year: 2012 · Value: 393.58 ppm from 12 monthly means and 69 valid cell-months.",
+   "formula": "μ = Σ(xᵢ·cos φᵢ)/Σ(cos φᵢ) over valid cells = 393.58 ppm; 12 of 12 months have data, 69 valid cell-months in the year.",
+   "concl": "The 2012 mean over Egypt was 393.58 ppm, +1.24 ppm (+0.32%) above the global mean for the same year (392.34 ppm); that gap is larger than the median retrieval standard error (0.68 ppm)."
+  },
+  {
+   "id": "an-6",
+   "title": "6. Annual mean carbon dioxide (XCO2) over Egypt, 2014",
+   "fig": "Indicator: annual mean column carbon dioxide (XCO2) · Place: Egypt (6 grid cells of 5°×5°) · Year: 2014 · Value: 397.95 ppm from 12 monthly means and 61 valid cell-months.",
+   "formula": "μ = Σ(xᵢ·cos φᵢ)/Σ(cos φᵢ) over valid cells = 397.95 ppm; 12 of 12 months have data, 61 valid cell-months in the year.",
+   "concl": "The 2014 mean over Egypt was 397.95 ppm, +1.13 ppm (+0.28%) above the global mean for the same year (396.82 ppm); that gap is larger than the median retrieval standard error (0.68 ppm)."
+  },
+  {
+   "id": "an-7",
+   "title": "7. Linear trend in carbon dioxide (XCO2) over Egypt, 2003–2014",
+   "fig": "Indicator: deseasonalised linear trend · Place: Egypt · Period: 2003-01 to 2014-12 (143 monthly means) · Value: +2.14 ppm/year (R²=0.981, standard error 0.025).",
+   "formula": "β = Σ(tᵢ−t̄)(aᵢ−ā) / Σ(tᵢ−t̄)² = +2.14 ppm/year, where aᵢ = xᵢ − the mean of the same calendar month, t̄ = 2008.96, and n = 143.",
+   "concl": "At this rate the column above Egypt gained about 23.50 ppm over 11 years, faster the global mean (+2.04 ppm/year), a difference of +0.10 ppm/year; R²=0.981 means the straight line explains most of the variance left after removing seasonality."
+  },
+  {
+   "id": "an-8",
+   "title": "8. Linear trend in methane (XCH4) over Egypt, 2003–2014",
+   "fig": "Indicator: deseasonalised linear trend · Place: Egypt · Period: 2003-01 to 2014-12 (144 monthly means) · Value: +4.87 ppb/year (R²=0.877, standard error 0.153).",
+   "formula": "β = Σ(tᵢ−t̄)(aᵢ−ā) / Σ(tᵢ−t̄)² = +4.87 ppb/year, where aᵢ = xᵢ − the mean of the same calendar month, t̄ = 2008.96, and n = 144.",
+   "concl": "At this rate the column above Egypt gained about 53.58 ppb over 11 years, slower the global mean (+5.62 ppb/year), a difference of -0.75 ppb/year; R²=0.877 means the straight line explains most of the variance left after removing seasonality."
+  },
+  {
+   "id": "an-9",
+   "title": "9. Seasonal cycle of carbon dioxide (XCO2) over Egypt",
+   "fig": "Indicator: seasonal amplitude (highest monthly climatology minus lowest) · Place: Egypt · Period: 2003–2014 · Value: 5.54 ppm, peaking in May (389.13 ppm) and lowest in September (383.58 ppm).",
+   "formula": "A = max(clim) − min(clim) = 389.13 − 383.58 = 5.54 ppm; clim(m) = the mean of every value falling in calendar month m across the 12 years (143 months available).",
+   "concl": "Column carbon dioxide (XCO2) over Egypt swings by 5.54 ppm between May and September, which is 1.4% of the annual level; so comparing two different months without matching the calendar month would confuse the season with the trend."
+  },
+  {
+   "id": "an-10",
+   "title": "10. Seasonal cycle of methane (XCH4) over Egypt",
+   "fig": "Indicator: seasonal amplitude (highest monthly climatology minus lowest) · Place: Egypt · Period: 2003–2014 · Value: 27.35 ppb, peaking in August (1,813.52 ppb) and lowest in February (1,786.18 ppb).",
+   "formula": "A = max(clim) − min(clim) = 1,813.52 − 1,786.18 = 27.35 ppb; clim(m) = the mean of every value falling in calendar month m across the 12 years (144 months available).",
+   "concl": "Column methane (XCH4) over Egypt swings by 27.35 ppb between August and February, which is 1.5% of the annual level; so comparing two different months without matching the calendar month would confuse the season with the trend."
+  },
+  {
+   "id": "an-11",
+   "title": "11. Gap between Egypt and the global mean in carbon dioxide (XCO2), 2014",
+   "fig": "Indicator: regional annual mean minus the global annual mean · Place: Egypt · Year: 2014 · Value: +1.13 ppm (region 397.95 versus globe 396.82).",
+   "formula": "G = μ(region, 2014) − μ(globe, 2014) = 397.95 − 396.82 = +1.13 ppm.",
+   "concl": "The gap of +1.13 ppm is larger than the median retrieval standard error (0.68 ppm), so it can be read as a signal above retrieval noise; either way it is small next to the 11-year change (about 22.4 ppm)."
+  },
+  {
+   "id": "an-12",
+   "title": "12. Gap between Egypt and the global mean in methane (XCH4), 2014",
+   "fig": "Indicator: regional annual mean minus the global annual mean · Place: Egypt · Year: 2014 · Value: +26.26 ppb (region 1,828.85 versus globe 1,802.58).",
+   "formula": "G = μ(region, 2014) − μ(globe, 2014) = 1,828.85 − 1,802.58 = +26.26 ppb.",
+   "concl": "The gap of +26.26 ppb is larger than the median retrieval standard error (7.59 ppb), so it can be read as a signal above retrieval noise; either way it is small next to the 11-year change (about 61.8 ppb)."
+  },
+  {
+   "id": "an-13",
+   "title": "13. Measurement coverage of carbon dioxide (XCO2) over Egypt",
+   "fig": "Indicator: months with at least one valid retrieval and valid cell-months · Place: Egypt · Period: 2003–2014 · Value: 143 of 144 months (99.3%) and 774 valid cell-months out of 864.",
+   "formula": "C = months with data / 144 = 143/144 = 99.3%; sampling density = 774/864 = 89.6%.",
+   "concl": "Of 144 months, Egypt has a retrieval in 143 and none at all in 1; so any annual figure here covers what was actually measured, and areas with thinner sampling deserve more caution."
+  },
+  {
+   "id": "an-14",
+   "title": "14. Year-on-year change in carbon dioxide (XCO2) over Egypt, 2009→2010",
+   "fig": "Indicator: annual mean of one year minus the previous year · Place: Egypt · Year: 2010 · Value: +2.69 ppm (+0.70%).",
+   "formula": "Δ = μ(2010) − μ(2009) = 389.58 − 386.89 = +2.69 ppm, i.e. +0.70%.",
+   "concl": "The level above Egypt moved +2.69 ppm in one year against +2.20 ppm globally in the same year; the difference between the two (+0.50 ppm) mainly reflects transport variability and sampling, not a sudden local emission."
+  },
+  {
+   "id": "an-15",
+   "title": "15. Year-on-year change in carbon dioxide (XCO2) over Egypt, 2010→2011",
+   "fig": "Indicator: annual mean of one year minus the previous year · Place: Egypt · Year: 2011 · Value: +1.53 ppm (+0.39%).",
+   "formula": "Δ = μ(2011) − μ(2010) = 391.11 − 389.58 = +1.53 ppm, i.e. +0.39%.",
+   "concl": "The level above Egypt moved +1.53 ppm in one year against +1.84 ppm globally in the same year; the difference between the two (-0.31 ppm) mainly reflects transport variability and sampling, not a sudden local emission."
+  },
+  {
+   "id": "an-16",
+   "title": "16. Year-on-year change in carbon dioxide (XCO2) over Egypt, 2013→2014",
+   "fig": "Indicator: annual mean of one year minus the previous year · Place: Egypt · Year: 2014 · Value: +1.61 ppm (+0.41%).",
+   "formula": "Δ = μ(2014) − μ(2013) = 397.95 − 396.34 = +1.61 ppm, i.e. +0.41%.",
+   "concl": "The level above Egypt moved +1.61 ppm in one year against +1.71 ppm globally in the same year; the difference between the two (-0.09 ppm) mainly reflects transport variability and sampling, not a sudden local emission."
+  },
+  {
+   "id": "an-17",
+   "title": "17. Year-on-year change in methane (XCH4) over Egypt, 2013→2014",
+   "fig": "Indicator: annual mean of one year minus the previous year · Place: Egypt · Year: 2014 · Value: +4.05 ppb (+0.22%).",
+   "formula": "Δ = μ(2014) − μ(2013) = 1,828.85 − 1,824.80 = +4.05 ppb, i.e. +0.22%.",
+   "concl": "The level above Egypt moved +4.05 ppb in one year against +8.13 ppb globally in the same year; the difference between the two (-4.09 ppb) mainly reflects transport variability and sampling, not a sudden local emission."
+  },
+  {
+   "id": "an-18",
+   "title": "18. Annual mean carbon dioxide (XCO2) over Cairo, 2014",
+   "fig": "Indicator: annual mean column carbon dioxide (XCO2) · Place: Cairo (1 grid cells of 5°×5°) · Year: 2014 · Value: 398.40 ppm from 12 monthly means and 12 valid cell-months.",
+   "formula": "μ = Σ(xᵢ·cos φᵢ)/Σ(cos φᵢ) over valid cells = 398.40 ppm; 12 of 12 months have data, 12 valid cell-months in the year.",
+   "concl": "The 2014 mean over Cairo was 398.40 ppm, +1.58 ppm (+0.40%) above the global mean for the same year (396.82 ppm); that gap is larger than the median retrieval standard error (0.68 ppm). The Cairo cell is the nearest 5° cell to the city centre; it is not the city itself."
+  },
+  {
+   "id": "an-19",
+   "title": "19. Linear trend in carbon dioxide (XCO2) over Cairo, 2003–2014",
+   "fig": "Indicator: deseasonalised linear trend · Place: Cairo · Period: 2003-01 to 2014-12 (138 monthly means) · Value: +2.05 ppm/year (R²=0.969, standard error 0.031).",
+   "formula": "β = Σ(tᵢ−t̄)(aᵢ−ā) / Σ(tᵢ−t̄)² = +2.05 ppm/year, where aᵢ = xᵢ − the mean of the same calendar month, t̄ = 2008.96, and n = 138.",
+   "concl": "At this rate the column above Cairo gained about 22.51 ppm over 11 years, about as fast as the global mean (+2.04 ppm/year), a difference of +0.01 ppm/year; R²=0.969 means the straight line explains most of the variance left after removing seasonality."
+  },
+  {
+   "id": "an-20",
+   "title": "20. Annual mean carbon dioxide (XCO2) over Nile Valley and Delta, 2014",
+   "fig": "Indicator: annual mean column carbon dioxide (XCO2) · Place: Nile Valley and Delta (4 grid cells of 5°×5°) · Year: 2014 · Value: 398.03 ppm from 12 monthly means and 37 valid cell-months.",
+   "formula": "μ = Σ(xᵢ·cos φᵢ)/Σ(cos φᵢ) over valid cells = 398.03 ppm; 12 of 12 months have data, 37 valid cell-months in the year.",
+   "concl": "The 2014 mean over Nile Valley and Delta was 398.03 ppm, +1.20 ppm (+0.30%) above the global mean for the same year (396.82 ppm); that gap is larger than the median retrieval standard error (0.68 ppm)."
+  },
+  {
+   "id": "an-21",
+   "title": "21. Annual mean carbon dioxide (XCO2) over Western Desert, 2014",
+   "fig": "Indicator: annual mean column carbon dioxide (XCO2) · Place: Western Desert (2 grid cells of 5°×5°) · Year: 2014 · Value: 397.50 ppm from 12 monthly means and 20 valid cell-months.",
+   "formula": "μ = Σ(xᵢ·cos φᵢ)/Σ(cos φᵢ) over valid cells = 397.50 ppm; 12 of 12 months have data, 20 valid cell-months in the year.",
+   "concl": "The 2014 mean over Western Desert was 397.50 ppm, +0.68 ppm (+0.17%) above the global mean for the same year (396.82 ppm); that gap is not larger than the median retrieval standard error (0.68 ppm)."
+  },
+  {
+   "id": "an-22",
+   "title": "22. Annual mean carbon dioxide (XCO2) over Upper Egypt, 2014",
+   "fig": "Indicator: annual mean column carbon dioxide (XCO2) · Place: Upper Egypt (2 grid cells of 5°×5°) · Year: 2014 · Value: 397.92 ppm from 12 monthly means and 24 valid cell-months.",
+   "formula": "μ = Σ(xᵢ·cos φᵢ)/Σ(cos φᵢ) over valid cells = 397.92 ppm; 12 of 12 months have data, 24 valid cell-months in the year.",
+   "concl": "The 2014 mean over Upper Egypt was 397.92 ppm, +1.09 ppm (+0.28%) above the global mean for the same year (396.82 ppm); that gap is larger than the median retrieval standard error (0.68 ppm)."
+  },
+  {
+   "id": "an-23",
+   "title": "23. Annual mean carbon dioxide (XCO2) over North coast (Alexandria), 2014",
+   "fig": "Indicator: annual mean column carbon dioxide (XCO2) · Place: North coast (Alexandria) (1 grid cells of 5°×5°) · Year: 2014 · Value: 397.45 ppm from 6 monthly means and 6 valid cell-months.",
+   "formula": "μ = Σ(xᵢ·cos φᵢ)/Σ(cos φᵢ) over valid cells = 397.45 ppm; 6 of 12 months have data, 6 valid cell-months in the year.",
+   "concl": "The 2014 mean over North coast (Alexandria) was 397.45 ppm, +0.63 ppm (+0.16%) above the global mean for the same year (396.82 ppm); that gap is not larger than the median retrieval standard error (0.68 ppm)."
+  },
+  {
+   "id": "an-24",
+   "title": "24. Annual mean carbon dioxide (XCO2) over Aswan, 2014",
+   "fig": "Indicator: annual mean column carbon dioxide (XCO2) · Place: Aswan (1 grid cells of 5°×5°) · Year: 2014 · Value: 398.14 ppm from 12 monthly means and 12 valid cell-months.",
+   "formula": "μ = Σ(xᵢ·cos φᵢ)/Σ(cos φᵢ) over valid cells = 398.14 ppm; 12 of 12 months have data, 12 valid cell-months in the year.",
+   "concl": "The 2014 mean over Aswan was 398.14 ppm, +1.32 ppm (+0.33%) above the global mean for the same year (396.82 ppm); that gap is larger than the median retrieval standard error (0.68 ppm)."
+  },
+  {
+   "id": "an-25",
+   "title": "25. Annual mean carbon dioxide (XCO2) over Egypt and immediate surroundings, 2014",
+   "fig": "Indicator: annual mean column carbon dioxide (XCO2) · Place: Egypt and immediate surroundings (12 grid cells of 5°×5°) · Year: 2014 · Value: 398.18 ppm from 12 monthly means and 126 valid cell-months.",
+   "formula": "μ = Σ(xᵢ·cos φᵢ)/Σ(cos φᵢ) over valid cells = 398.18 ppm; 12 of 12 months have data, 126 valid cell-months in the year.",
+   "concl": "The 2014 mean over Egypt and immediate surroundings was 398.18 ppm, +1.36 ppm (+0.34%) above the global mean for the same year (396.82 ppm); that gap is larger than the median retrieval standard error (0.68 ppm)."
+  },
+  {
+   "id": "an-26",
+   "title": "26. Linear trend in carbon dioxide (XCO2) over Arab region, 2003–2014",
+   "fig": "Indicator: deseasonalised linear trend · Place: Arab region · Period: 2003-01 to 2014-12 (144 monthly means) · Value: +2.06 ppm/year (R²=0.989, standard error 0.018).",
+   "formula": "β = Σ(tᵢ−t̄)(aᵢ−ā) / Σ(tᵢ−t̄)² = +2.06 ppm/year, where aᵢ = xᵢ − the mean of the same calendar month, t̄ = 2008.96, and n = 144.",
+   "concl": "At this rate the column above Arab region gained about 22.64 ppm over 11 years, about as fast as the global mean (+2.04 ppm/year), a difference of +0.02 ppm/year; R²=0.989 means the straight line explains most of the variance left after removing seasonality."
+  },
+  {
+   "id": "an-27",
+   "title": "27. Linear trend in methane (XCH4) over Arab region, 2003–2014",
+   "fig": "Indicator: deseasonalised linear trend · Place: Arab region · Period: 2003-01 to 2014-12 (144 monthly means) · Value: +5.39 ppb/year (R²=0.921, standard error 0.132).",
+   "formula": "β = Σ(tᵢ−t̄)(aᵢ−ā) / Σ(tᵢ−t̄)² = +5.39 ppb/year, where aᵢ = xᵢ − the mean of the same calendar month, t̄ = 2008.96, and n = 144.",
+   "concl": "At this rate the column above Arab region gained about 59.32 ppb over 11 years, slower the global mean (+5.62 ppb/year), a difference of -0.22 ppb/year; R²=0.921 means the straight line explains most of the variance left after removing seasonality."
+  },
+  {
+   "id": "an-28",
+   "title": "28. Seasonal cycle of carbon dioxide (XCO2) over Arab region",
+   "fig": "Indicator: seasonal amplitude (highest monthly climatology minus lowest) · Place: Arab region · Period: 2003–2014 · Value: 3.55 ppm, peaking in May (388.31 ppm) and lowest in September (384.76 ppm).",
+   "formula": "A = max(clim) − min(clim) = 388.31 − 384.76 = 3.55 ppm; clim(m) = the mean of every value falling in calendar month m across the 12 years (144 months available).",
+   "concl": "Column carbon dioxide (XCO2) over Arab region swings by 3.55 ppm between May and September, which is 0.9% of the annual level; so comparing two different months without matching the calendar month would confuse the season with the trend."
+  },
+  {
+   "id": "an-29",
+   "title": "29. Gap between Arab region and the global mean in carbon dioxide (XCO2), 2014",
+   "fig": "Indicator: regional annual mean minus the global annual mean · Place: Arab region · Year: 2014 · Value: +1.37 ppm (region 398.19 versus globe 396.82).",
+   "formula": "G = μ(region, 2014) − μ(globe, 2014) = 398.19 − 396.82 = +1.37 ppm.",
+   "concl": "The gap of +1.37 ppm is larger than the median retrieval standard error (0.68 ppm), so it can be read as a signal above retrieval noise; either way it is small next to the 11-year change (about 22.4 ppm)."
+  },
+  {
+   "id": "an-30",
+   "title": "30. Measurement coverage of carbon dioxide (XCO2) over Arab region",
+   "fig": "Indicator: months with at least one valid retrieval and valid cell-months · Place: Arab region · Period: 2003–2014 · Value: 144 of 144 months (100.0%) and 7,657 valid cell-months out of 9,504.",
+   "formula": "C = months with data / 144 = 144/144 = 100.0%; sampling density = 7,657/9,504 = 80.6%.",
+   "concl": "Of 144 months, Arab region has a retrieval in 144 and none at all in 0; so any annual figure here covers what was actually measured, and areas with thinner sampling deserve more caution."
+  },
+  {
+   "id": "an-31",
+   "title": "31. Annual mean carbon dioxide (XCO2) over Arabian Peninsula, 2014",
+   "fig": "Indicator: annual mean column carbon dioxide (XCO2) · Place: Arabian Peninsula (15 grid cells of 5°×5°) · Year: 2014 · Value: 399.09 ppm from 12 monthly means and 136 valid cell-months.",
+   "formula": "μ = Σ(xᵢ·cos φᵢ)/Σ(cos φᵢ) over valid cells = 399.09 ppm; 12 of 12 months have data, 136 valid cell-months in the year.",
+   "concl": "The 2014 mean over Arabian Peninsula was 399.09 ppm, +2.27 ppm (+0.57%) above the global mean for the same year (396.82 ppm); that gap is larger than the median retrieval standard error (0.68 ppm)."
+  },
+  {
+   "id": "an-32",
+   "title": "32. Linear trend in carbon dioxide (XCO2) over Arabian Peninsula, 2003–2014",
+   "fig": "Indicator: deseasonalised linear trend · Place: Arabian Peninsula · Period: 2003-01 to 2014-12 (144 monthly means) · Value: +2.08 ppm/year (R²=0.980, standard error 0.025).",
+   "formula": "β = Σ(tᵢ−t̄)(aᵢ−ā) / Σ(tᵢ−t̄)² = +2.08 ppm/year, where aᵢ = xᵢ − the mean of the same calendar month, t̄ = 2008.96, and n = 144.",
+   "concl": "At this rate the column above Arabian Peninsula gained about 22.90 ppm over 11 years, about as fast as the global mean (+2.04 ppm/year), a difference of +0.05 ppm/year; R²=0.980 means the straight line explains most of the variance left after removing seasonality."
+  },
+  {
+   "id": "an-33",
+   "title": "33. Annual mean carbon dioxide (XCO2) over Gulf states, 2014",
+   "fig": "Indicator: annual mean column carbon dioxide (XCO2) · Place: Gulf states (3 grid cells of 5°×5°) · Year: 2014 · Value: 399.55 ppm from 12 monthly means and 23 valid cell-months.",
+   "formula": "μ = Σ(xᵢ·cos φᵢ)/Σ(cos φᵢ) over valid cells = 399.55 ppm; 12 of 12 months have data, 23 valid cell-months in the year.",
+   "concl": "The 2014 mean over Gulf states was 399.55 ppm, +2.72 ppm (+0.69%) above the global mean for the same year (396.82 ppm); that gap is larger than the median retrieval standard error (0.68 ppm)."
+  },
+  {
+   "id": "an-34",
+   "title": "34. Linear trend in carbon dioxide (XCO2) over Gulf states, 2003–2014",
+   "fig": "Indicator: deseasonalised linear trend · Place: Gulf states · Period: 2003-01 to 2014-12 (130 monthly means) · Value: +1.99 ppm/year (R²=0.927, standard error 0.049).",
+   "formula": "β = Σ(tᵢ−t̄)(aᵢ−ā) / Σ(tᵢ−t̄)² = +1.99 ppm/year, where aᵢ = xᵢ − the mean of the same calendar month, t̄ = 2008.96, and n = 130.",
+   "concl": "At this rate the column above Gulf states gained about 21.91 ppm over 11 years, about as fast as the global mean (+2.04 ppm/year), a difference of -0.04 ppm/year; R²=0.927 means the straight line explains most of the variance left after removing seasonality."
+  },
+  {
+   "id": "an-35",
+   "title": "35. Annual mean carbon dioxide (XCO2) over Mashreq, 2014",
+   "fig": "Indicator: annual mean column carbon dioxide (XCO2) · Place: Mashreq (2 grid cells of 5°×5°) · Year: 2014 · Value: 398.53 ppm from 12 monthly means and 21 valid cell-months.",
+   "formula": "μ = Σ(xᵢ·cos φᵢ)/Σ(cos φᵢ) over valid cells = 398.53 ppm; 12 of 12 months have data, 21 valid cell-months in the year.",
+   "concl": "The 2014 mean over Mashreq was 398.53 ppm, +1.71 ppm (+0.43%) above the global mean for the same year (396.82 ppm); that gap is larger than the median retrieval standard error (0.68 ppm)."
+  },
+  {
+   "id": "an-36",
+   "title": "36. Linear trend in carbon dioxide (XCO2) over Mashreq, 2003–2014",
+   "fig": "Indicator: deseasonalised linear trend · Place: Mashreq · Period: 2003-01 to 2014-12 (143 monthly means) · Value: +2.04 ppm/year (R²=0.983, standard error 0.022).",
+   "formula": "β = Σ(tᵢ−t̄)(aᵢ−ā) / Σ(tᵢ−t̄)² = +2.04 ppm/year, where aᵢ = xᵢ − the mean of the same calendar month, t̄ = 2008.96, and n = 143.",
+   "concl": "At this rate the column above Mashreq gained about 22.44 ppm over 11 years, about as fast as the global mean (+2.04 ppm/year), a difference of +0.00 ppm/year; R²=0.983 means the straight line explains most of the variance left after removing seasonality."
+  },
+  {
+   "id": "an-37",
+   "title": "37. Annual mean carbon dioxide (XCO2) over Maghreb, 2014",
+   "fig": "Indicator: annual mean column carbon dioxide (XCO2) · Place: Maghreb (12 grid cells of 5°×5°) · Year: 2014 · Value: 397.61 ppm from 12 monthly means and 89 valid cell-months.",
+   "formula": "μ = Σ(xᵢ·cos φᵢ)/Σ(cos φᵢ) over valid cells = 397.61 ppm; 12 of 12 months have data, 89 valid cell-months in the year.",
+   "concl": "The 2014 mean over Maghreb was 397.61 ppm, +0.78 ppm (+0.20%) above the global mean for the same year (396.82 ppm); that gap is larger than the median retrieval standard error (0.68 ppm)."
+  },
+  {
+   "id": "an-38",
+   "title": "38. Linear trend in carbon dioxide (XCO2) over Maghreb, 2003–2014",
+   "fig": "Indicator: deseasonalised linear trend · Place: Maghreb · Period: 2003-01 to 2014-12 (144 monthly means) · Value: +2.03 ppm/year (R²=0.986, standard error 0.020).",
+   "formula": "β = Σ(tᵢ−t̄)(aᵢ−ā) / Σ(tᵢ−t̄)² = +2.03 ppm/year, where aᵢ = xᵢ − the mean of the same calendar month, t̄ = 2008.96, and n = 144.",
+   "concl": "At this rate the column above Maghreb gained about 22.36 ppm over 11 years, about as fast as the global mean (+2.04 ppm/year), a difference of -0.00 ppm/year; R²=0.986 means the straight line explains most of the variance left after removing seasonality."
+  },
+  {
+   "id": "an-39",
+   "title": "39. Annual mean carbon dioxide (XCO2) over Nile Basin, 2014",
+   "fig": "Indicator: annual mean column carbon dioxide (XCO2) · Place: Nile Basin (21 grid cells of 5°×5°) · Year: 2014 · Value: 398.30 ppm from 12 monthly means and 171 valid cell-months.",
+   "formula": "μ = Σ(xᵢ·cos φᵢ)/Σ(cos φᵢ) over valid cells = 398.30 ppm; 12 of 12 months have data, 171 valid cell-months in the year.",
+   "concl": "The 2014 mean over Nile Basin was 398.30 ppm, +1.48 ppm (+0.37%) above the global mean for the same year (396.82 ppm); that gap is larger than the median retrieval standard error (0.68 ppm)."
+  },
+  {
+   "id": "an-40",
+   "title": "40. Linear trend in carbon dioxide (XCO2) over Nile Basin, 2003–2014",
+   "fig": "Indicator: deseasonalised linear trend · Place: Nile Basin · Period: 2003-01 to 2014-12 (144 monthly means) · Value: +2.10 ppm/year (R²=0.987, standard error 0.020).",
+   "formula": "β = Σ(tᵢ−t̄)(aᵢ−ā) / Σ(tᵢ−t̄)² = +2.10 ppm/year, where aᵢ = xᵢ − the mean of the same calendar month, t̄ = 2008.96, and n = 144.",
+   "concl": "At this rate the column above Nile Basin gained about 23.09 ppm over 11 years, faster the global mean (+2.04 ppm/year), a difference of +0.06 ppm/year; R²=0.987 means the straight line explains most of the variance left after removing seasonality."
+  },
+  {
+   "id": "an-41",
+   "title": "41. Annual mean carbon dioxide (XCO2) over Horn of Africa, 2014",
+   "fig": "Indicator: annual mean column carbon dioxide (XCO2) · Place: Horn of Africa (12 grid cells of 5°×5°) · Year: 2014 · Value: 398.50 ppm from 12 monthly means and 72 valid cell-months.",
+   "formula": "μ = Σ(xᵢ·cos φᵢ)/Σ(cos φᵢ) over valid cells = 398.50 ppm; 12 of 12 months have data, 72 valid cell-months in the year.",
+   "concl": "The 2014 mean over Horn of Africa was 398.50 ppm, +1.67 ppm (+0.42%) above the global mean for the same year (396.82 ppm); that gap is larger than the median retrieval standard error (0.68 ppm)."
+  },
+  {
+   "id": "an-42",
+   "title": "42. Linear trend in carbon dioxide (XCO2) over Horn of Africa, 2003–2014",
+   "fig": "Indicator: deseasonalised linear trend · Place: Horn of Africa · Period: 2003-01 to 2014-12 (144 monthly means) · Value: +1.99 ppm/year (R²=0.986, standard error 0.020).",
+   "formula": "β = Σ(tᵢ−t̄)(aᵢ−ā) / Σ(tᵢ−t̄)² = +1.99 ppm/year, where aᵢ = xᵢ − the mean of the same calendar month, t̄ = 2008.96, and n = 144.",
+   "concl": "At this rate the column above Horn of Africa gained about 21.84 ppm over 11 years, slower the global mean (+2.04 ppm/year), a difference of -0.05 ppm/year; R²=0.986 means the straight line explains most of the variance left after removing seasonality."
+  },
+  {
+   "id": "an-43",
+   "title": "43. Annual mean carbon dioxide (XCO2) over Saudi Arabia, 2014",
+   "fig": "Indicator: annual mean column carbon dioxide (XCO2) · Place: Saudi Arabia (12 grid cells of 5°×5°) · Year: 2014 · Value: 399.01 ppm from 12 monthly means and 109 valid cell-months.",
+   "formula": "μ = Σ(xᵢ·cos φᵢ)/Σ(cos φᵢ) over valid cells = 399.01 ppm; 12 of 12 months have data, 109 valid cell-months in the year.",
+   "concl": "The 2014 mean over Saudi Arabia was 399.01 ppm, +2.18 ppm (+0.55%) above the global mean for the same year (396.82 ppm); that gap is larger than the median retrieval standard error (0.68 ppm)."
+  },
+  {
+   "id": "an-44",
+   "title": "44. Annual mean carbon dioxide (XCO2) over Iraq, 2014",
+   "fig": "Indicator: annual mean column carbon dioxide (XCO2) · Place: Iraq (2 grid cells of 5°×5°) · Year: 2014 · Value: 398.32 ppm from 12 monthly means and 22 valid cell-months.",
+   "formula": "μ = Σ(xᵢ·cos φᵢ)/Σ(cos φᵢ) over valid cells = 398.32 ppm; 12 of 12 months have data, 22 valid cell-months in the year.",
+   "concl": "The 2014 mean over Iraq was 398.32 ppm, +1.50 ppm (+0.38%) above the global mean for the same year (396.82 ppm); that gap is larger than the median retrieval standard error (0.68 ppm)."
+  },
+  {
+   "id": "an-45",
+   "title": "45. Annual mean carbon dioxide (XCO2) over United Arab Emirates, 2014",
+   "fig": "Indicator: annual mean column carbon dioxide (XCO2) · Place: United Arab Emirates (4 grid cells of 5°×5°) · Year: 2014 · Value: 399.31 ppm from 12 monthly means and 36 valid cell-months.",
+   "formula": "μ = Σ(xᵢ·cos φᵢ)/Σ(cos φᵢ) over valid cells = 399.31 ppm; 12 of 12 months have data, 36 valid cell-months in the year.",
+   "concl": "The 2014 mean over United Arab Emirates was 399.31 ppm, +2.49 ppm (+0.63%) above the global mean for the same year (396.82 ppm); that gap is larger than the median retrieval standard error (0.68 ppm)."
+  },
+  {
+   "id": "an-46",
+   "title": "46. Annual mean carbon dioxide (XCO2) over Yemen, 2014",
+   "fig": "Indicator: annual mean column carbon dioxide (XCO2) · Place: Yemen (3 grid cells of 5°×5°) · Year: 2014 · Value: 398.65 ppm from 11 monthly means and 23 valid cell-months.",
+   "formula": "μ = Σ(xᵢ·cos φᵢ)/Σ(cos φᵢ) over valid cells = 398.65 ppm; 11 of 12 months have data, 23 valid cell-months in the year.",
+   "concl": "The 2014 mean over Yemen was 398.65 ppm, +1.82 ppm (+0.46%) above the global mean for the same year (396.82 ppm); that gap is larger than the median retrieval standard error (0.68 ppm)."
+  },
+  {
+   "id": "an-47",
+   "title": "47. Annual mean carbon dioxide (XCO2) over Oman, 2014",
+   "fig": "Indicator: annual mean column carbon dioxide (XCO2) · Place: Oman (2 grid cells of 5°×5°) · Year: 2014 · Value: 399.18 ppm from 12 monthly means and 16 valid cell-months.",
+   "formula": "μ = Σ(xᵢ·cos φᵢ)/Σ(cos φᵢ) over valid cells = 399.18 ppm; 12 of 12 months have data, 16 valid cell-months in the year.",
+   "concl": "The 2014 mean over Oman was 399.18 ppm, +2.36 ppm (+0.59%) above the global mean for the same year (396.82 ppm); that gap is larger than the median retrieval standard error (0.68 ppm)."
+  },
+  {
+   "id": "an-48",
+   "title": "48. Annual mean carbon dioxide (XCO2) over Kuwait, 2014",
+   "fig": "Indicator: annual mean column carbon dioxide (XCO2) · Place: Kuwait (1 grid cells of 5°×5°) · Year: 2014 · Value: 398.45 ppm from 9 monthly means and 9 valid cell-months.",
+   "formula": "μ = Σ(xᵢ·cos φᵢ)/Σ(cos φᵢ) over valid cells = 398.45 ppm; 9 of 12 months have data, 9 valid cell-months in the year.",
+   "concl": "The 2014 mean over Kuwait was 398.45 ppm, +1.63 ppm (+0.41%) above the global mean for the same year (396.82 ppm); that gap is larger than the median retrieval standard error (0.68 ppm)."
+  },
+  {
+   "id": "an-49",
+   "title": "49. Annual mean carbon dioxide (XCO2) over Libya, 2014",
+   "fig": "Indicator: annual mean column carbon dioxide (XCO2) · Place: Libya (6 grid cells of 5°×5°) · Year: 2014 · Value: 398.20 ppm from 12 monthly means and 64 valid cell-months.",
+   "formula": "μ = Σ(xᵢ·cos φᵢ)/Σ(cos φᵢ) over valid cells = 398.20 ppm; 12 of 12 months have data, 64 valid cell-months in the year.",
+   "concl": "The 2014 mean over Libya was 398.20 ppm, +1.38 ppm (+0.35%) above the global mean for the same year (396.82 ppm); that gap is larger than the median retrieval standard error (0.68 ppm)."
+  },
+  {
+   "id": "an-50",
+   "title": "50. Annual mean carbon dioxide (XCO2) over Algeria, 2014",
+   "fig": "Indicator: annual mean column carbon dioxide (XCO2) · Place: Algeria (12 grid cells of 5°×5°) · Year: 2014 · Value: 398.06 ppm from 12 monthly means and 106 valid cell-months.",
+   "formula": "μ = Σ(xᵢ·cos φᵢ)/Σ(cos φᵢ) over valid cells = 398.06 ppm; 12 of 12 months have data, 106 valid cell-months in the year.",
+   "concl": "The 2014 mean over Algeria was 398.06 ppm, +1.24 ppm (+0.31%) above the global mean for the same year (396.82 ppm); that gap is larger than the median retrieval standard error (0.68 ppm)."
+  },
+  {
+   "id": "an-51",
+   "title": "51. Annual mean carbon dioxide (XCO2) over Morocco, 2014",
+   "fig": "Indicator: annual mean column carbon dioxide (XCO2) · Place: Morocco (4 grid cells of 5°×5°) · Year: 2014 · Value: 397.49 ppm from 12 monthly means and 28 valid cell-months.",
+   "formula": "μ = Σ(xᵢ·cos φᵢ)/Σ(cos φᵢ) over valid cells = 397.49 ppm; 12 of 12 months have data, 28 valid cell-months in the year.",
+   "concl": "The 2014 mean over Morocco was 397.49 ppm, +0.67 ppm (+0.17%) above the global mean for the same year (396.82 ppm); that gap is not larger than the median retrieval standard error (0.68 ppm)."
+  },
+  {
+   "id": "an-52",
+   "title": "52. Annual mean carbon dioxide (XCO2) over Tunisia, 2014",
+   "fig": "Indicator: annual mean column carbon dioxide (XCO2) · Place: Tunisia (2 grid cells of 5°×5°) · Year: 2014 · Value: 398.03 ppm from 12 monthly means and 17 valid cell-months.",
+   "formula": "μ = Σ(xᵢ·cos φᵢ)/Σ(cos φᵢ) over valid cells = 398.03 ppm; 12 of 12 months have data, 17 valid cell-months in the year.",
+   "concl": "The 2014 mean over Tunisia was 398.03 ppm, +1.21 ppm (+0.30%) above the global mean for the same year (396.82 ppm); that gap is larger than the median retrieval standard error (0.68 ppm)."
+  },
+  {
+   "id": "an-53",
+   "title": "53. Annual mean carbon dioxide (XCO2) over Sudan, 2014",
+   "fig": "Indicator: annual mean column carbon dioxide (XCO2) · Place: Sudan (12 grid cells of 5°×5°) · Year: 2014 · Value: 398.47 ppm from 12 monthly means and 86 valid cell-months.",
+   "formula": "μ = Σ(xᵢ·cos φᵢ)/Σ(cos φᵢ) over valid cells = 398.47 ppm; 12 of 12 months have data, 86 valid cell-months in the year.",
+   "concl": "The 2014 mean over Sudan was 398.47 ppm, +1.65 ppm (+0.42%) above the global mean for the same year (396.82 ppm); that gap is larger than the median retrieval standard error (0.68 ppm)."
+  },
+  {
+   "id": "an-54",
+   "title": "54. Annual mean carbon dioxide (XCO2) over Somalia, 2014",
+   "fig": "Indicator: annual mean column carbon dioxide (XCO2) · Place: Somalia (4 grid cells of 5°×5°) · Year: 2014 · Value: 397.74 ppm from 12 monthly means and 37 valid cell-months.",
+   "formula": "μ = Σ(xᵢ·cos φᵢ)/Σ(cos φᵢ) over valid cells = 397.74 ppm; 12 of 12 months have data, 37 valid cell-months in the year.",
+   "concl": "The 2014 mean over Somalia was 397.74 ppm, +0.92 ppm (+0.23%) above the global mean for the same year (396.82 ppm); that gap is larger than the median retrieval standard error (0.68 ppm)."
+  },
+  {
+   "id": "an-55",
+   "title": "55. Gap between Saudi Arabia and the global mean in carbon dioxide (XCO2), 2014",
+   "fig": "Indicator: regional annual mean minus the global annual mean · Place: Saudi Arabia · Year: 2014 · Value: +2.18 ppm (region 399.01 versus globe 396.82).",
+   "formula": "G = μ(region, 2014) − μ(globe, 2014) = 399.01 − 396.82 = +2.18 ppm.",
+   "concl": "The gap of +2.18 ppm is larger than the median retrieval standard error (0.68 ppm), so it can be read as a signal above retrieval noise; either way it is small next to the 11-year change (about 22.4 ppm)."
+  },
+  {
+   "id": "an-56",
+   "title": "56. Gap between Iraq and the global mean in carbon dioxide (XCO2), 2014",
+   "fig": "Indicator: regional annual mean minus the global annual mean · Place: Iraq · Year: 2014 · Value: +1.50 ppm (region 398.32 versus globe 396.82).",
+   "formula": "G = μ(region, 2014) − μ(globe, 2014) = 398.32 − 396.82 = +1.50 ppm.",
+   "concl": "The gap of +1.50 ppm is larger than the median retrieval standard error (0.68 ppm), so it can be read as a signal above retrieval noise; either way it is small next to the 11-year change (about 22.4 ppm)."
+  },
+  {
+   "id": "an-57",
+   "title": "57. Annual mean carbon dioxide (XCO2) over Turkey, 2014",
+   "fig": "Indicator: annual mean column carbon dioxide (XCO2) · Place: Turkey (4 grid cells of 5°×5°) · Year: 2014 · Value: 397.87 ppm from 11 monthly means and 35 valid cell-months.",
+   "formula": "μ = Σ(xᵢ·cos φᵢ)/Σ(cos φᵢ) over valid cells = 397.87 ppm; 11 of 12 months have data, 35 valid cell-months in the year.",
+   "concl": "The 2014 mean over Turkey was 397.87 ppm, +1.05 ppm (+0.26%) above the global mean for the same year (396.82 ppm); that gap is larger than the median retrieval standard error (0.68 ppm)."
+  },
+  {
+   "id": "an-58",
+   "title": "58. Annual mean carbon dioxide (XCO2) over Greece, 2014",
+   "fig": "Indicator: annual mean column carbon dioxide (XCO2) · Place: Greece (2 grid cells of 5°×5°) · Year: 2014 · Value: 397.00 ppm from 10 monthly means and 14 valid cell-months.",
+   "formula": "μ = Σ(xᵢ·cos φᵢ)/Σ(cos φᵢ) over valid cells = 397.00 ppm; 10 of 12 months have data, 14 valid cell-months in the year.",
+   "concl": "The 2014 mean over Greece was 397.00 ppm, +0.18 ppm (+0.05%) above the global mean for the same year (396.82 ppm); that gap is not larger than the median retrieval standard error (0.68 ppm)."
+  },
+  {
+   "id": "an-59",
+   "title": "59. Annual mean carbon dioxide (XCO2) over Chad, 2014",
+   "fig": "Indicator: annual mean column carbon dioxide (XCO2) · Place: Chad (6 grid cells of 5°×5°) · Year: 2014 · Value: 398.31 ppm from 12 monthly means and 49 valid cell-months.",
+   "formula": "μ = Σ(xᵢ·cos φᵢ)/Σ(cos φᵢ) over valid cells = 398.31 ppm; 12 of 12 months have data, 49 valid cell-months in the year.",
+   "concl": "The 2014 mean over Chad was 398.31 ppm, +1.49 ppm (+0.37%) above the global mean for the same year (396.82 ppm); that gap is larger than the median retrieval standard error (0.68 ppm)."
+  },
+  {
+   "id": "an-60",
+   "title": "60. Annual mean carbon dioxide (XCO2) over Niger, 2014",
+   "fig": "Indicator: annual mean column carbon dioxide (XCO2) · Place: Niger (9 grid cells of 5°×5°) · Year: 2014 · Value: 398.40 ppm from 12 monthly means and 74 valid cell-months.",
+   "formula": "μ = Σ(xᵢ·cos φᵢ)/Σ(cos φᵢ) over valid cells = 398.40 ppm; 12 of 12 months have data, 74 valid cell-months in the year.",
+   "concl": "The 2014 mean over Niger was 398.40 ppm, +1.58 ppm (+0.40%) above the global mean for the same year (396.82 ppm); that gap is larger than the median retrieval standard error (0.68 ppm)."
+  },
+  {
+   "id": "an-61",
+   "title": "61. Annual mean carbon dioxide (XCO2) over Ethiopia, 2014",
+   "fig": "Indicator: annual mean column carbon dioxide (XCO2) · Place: Ethiopia (4 grid cells of 5°×5°) · Year: 2014 · Value: 399.33 ppm from 12 monthly means and 31 valid cell-months.",
+   "formula": "μ = Σ(xᵢ·cos φᵢ)/Σ(cos φᵢ) over valid cells = 399.33 ppm; 12 of 12 months have data, 31 valid cell-months in the year.",
+   "concl": "The 2014 mean over Ethiopia was 399.33 ppm, +2.51 ppm (+0.63%) above the global mean for the same year (396.82 ppm); that gap is larger than the median retrieval standard error (0.68 ppm)."
+  },
+  {
+   "id": "an-62",
+   "title": "62. Annual mean carbon dioxide (XCO2) over Kenya, 2014",
+   "fig": "Indicator: annual mean column carbon dioxide (XCO2) · Place: Kenya (4 grid cells of 5°×5°) · Year: 2014 · Value: 397.44 ppm from 11 monthly means and 22 valid cell-months.",
+   "formula": "μ = Σ(xᵢ·cos φᵢ)/Σ(cos φᵢ) over valid cells = 397.44 ppm; 11 of 12 months have data, 22 valid cell-months in the year.",
+   "concl": "The 2014 mean over Kenya was 397.44 ppm, +0.62 ppm (+0.16%) above the global mean for the same year (396.82 ppm); that gap is not larger than the median retrieval standard error (0.68 ppm)."
+  },
+  {
+   "id": "an-63",
+   "title": "63. Annual mean carbon dioxide (XCO2) over Nigeria, 2014",
+   "fig": "Indicator: annual mean column carbon dioxide (XCO2) · Place: Nigeria (6 grid cells of 5°×5°) · Year: 2014 · Value: 398.96 ppm from 10 monthly means and 30 valid cell-months.",
+   "formula": "μ = Σ(xᵢ·cos φᵢ)/Σ(cos φᵢ) over valid cells = 398.96 ppm; 10 of 12 months have data, 30 valid cell-months in the year.",
+   "concl": "The 2014 mean over Nigeria was 398.96 ppm, +2.14 ppm (+0.54%) above the global mean for the same year (396.82 ppm); that gap is larger than the median retrieval standard error (0.68 ppm)."
+  },
+  {
+   "id": "an-64",
+   "title": "64. Annual mean carbon dioxide (XCO2) over Whole globe, 2003",
+   "fig": "Indicator: annual mean column carbon dioxide (XCO2) · Place: Whole globe (2592 grid cells of 5°×5°) · Year: 2003 · Value: 374.58 ppm from 12 monthly means and 5,459 valid cell-months.",
+   "formula": "μ = Σ(xᵢ·cos φᵢ)/Σ(cos φᵢ) over valid cells = 374.58 ppm; 12 of 12 months have data, 5,459 valid cell-months in the year.",
+   "concl": "The 2003 mean over Whole globe was 374.58 ppm, +0.00 ppm (+0.00%) below the global mean for the same year (374.58 ppm); that gap is not larger than the median retrieval standard error (0.68 ppm)."
+  },
+  {
+   "id": "an-65",
+   "title": "65. Annual mean carbon dioxide (XCO2) over Whole globe, 2006",
+   "fig": "Indicator: annual mean column carbon dioxide (XCO2) · Place: Whole globe (2592 grid cells of 5°×5°) · Year: 2006 · Value: 380.14 ppm from 12 monthly means and 5,838 valid cell-months.",
+   "formula": "μ = Σ(xᵢ·cos φᵢ)/Σ(cos φᵢ) over valid cells = 380.14 ppm; 12 of 12 months have data, 5,838 valid cell-months in the year.",
+   "concl": "The 2006 mean over Whole globe was 380.14 ppm, +0.00 ppm (+0.00%) below the global mean for the same year (380.14 ppm); that gap is not larger than the median retrieval standard error (0.68 ppm)."
+  },
+  {
+   "id": "an-66",
+   "title": "66. Annual mean carbon dioxide (XCO2) over Whole globe, 2009",
+   "fig": "Indicator: annual mean column carbon dioxide (XCO2) · Place: Whole globe (2592 grid cells of 5°×5°) · Year: 2009 · Value: 386.06 ppm from 12 monthly means and 7,704 valid cell-months.",
+   "formula": "μ = Σ(xᵢ·cos φᵢ)/Σ(cos φᵢ) over valid cells = 386.06 ppm; 12 of 12 months have data, 7,704 valid cell-months in the year.",
+   "concl": "The 2009 mean over Whole globe was 386.06 ppm, +0.00 ppm (+0.00%) below the global mean for the same year (386.06 ppm); that gap is not larger than the median retrieval standard error (0.68 ppm)."
+  },
+  {
+   "id": "an-67",
+   "title": "67. Annual mean carbon dioxide (XCO2) over Whole globe, 2012",
+   "fig": "Indicator: annual mean column carbon dioxide (XCO2) · Place: Whole globe (2592 grid cells of 5°×5°) · Year: 2012 · Value: 392.34 ppm from 12 monthly means and 7,352 valid cell-months.",
+   "formula": "μ = Σ(xᵢ·cos φᵢ)/Σ(cos φᵢ) over valid cells = 392.34 ppm; 12 of 12 months have data, 7,352 valid cell-months in the year.",
+   "concl": "The 2012 mean over Whole globe was 392.34 ppm, +0.00 ppm (+0.00%) below the global mean for the same year (392.34 ppm); that gap is not larger than the median retrieval standard error (0.68 ppm)."
+  },
+  {
+   "id": "an-68",
+   "title": "68. Annual mean carbon dioxide (XCO2) over Whole globe, 2014",
+   "fig": "Indicator: annual mean column carbon dioxide (XCO2) · Place: Whole globe (2592 grid cells of 5°×5°) · Year: 2014 · Value: 396.82 ppm from 12 monthly means and 6,407 valid cell-months.",
+   "formula": "μ = Σ(xᵢ·cos φᵢ)/Σ(cos φᵢ) over valid cells = 396.82 ppm; 12 of 12 months have data, 6,407 valid cell-months in the year.",
+   "concl": "The 2014 mean over Whole globe was 396.82 ppm, +0.00 ppm (+0.00%) below the global mean for the same year (396.82 ppm); that gap is not larger than the median retrieval standard error (0.68 ppm)."
+  },
+  {
+   "id": "an-69",
+   "title": "69. Linear trend in carbon dioxide (XCO2) over Whole globe, 2003–2014",
+   "fig": "Indicator: deseasonalised linear trend · Place: Whole globe · Period: 2003-01 to 2014-12 (144 monthly means) · Value: +2.04 ppm/year (R²=0.990, standard error 0.017).",
+   "formula": "β = Σ(tᵢ−t̄)(aᵢ−ā) / Σ(tᵢ−t̄)² = +2.04 ppm/year, where aᵢ = xᵢ − the mean of the same calendar month, t̄ = 2008.96, and n = 144.",
+   "concl": "At this rate the column above Whole globe gained about 22.39 ppm over 11 years, about as fast as the global mean (+2.04 ppm/year), a difference of +0.00 ppm/year; R²=0.990 means the straight line explains most of the variance left after removing seasonality."
+  },
+  {
+   "id": "an-70",
+   "title": "70. Linear trend in methane (XCH4) over Whole globe, 2003–2014",
+   "fig": "Indicator: deseasonalised linear trend · Place: Whole globe · Period: 2003-01 to 2014-12 (144 monthly means) · Value: +5.62 ppb/year (R²=0.934, standard error 0.125).",
+   "formula": "β = Σ(tᵢ−t̄)(aᵢ−ā) / Σ(tᵢ−t̄)² = +5.62 ppb/year, where aᵢ = xᵢ − the mean of the same calendar month, t̄ = 2008.96, and n = 144.",
+   "concl": "At this rate the column above Whole globe gained about 61.78 ppb over 11 years, about as fast as the global mean (+5.62 ppb/year), a difference of +0.00 ppb/year; R²=0.934 means the straight line explains most of the variance left after removing seasonality."
+  },
+  {
+   "id": "an-71",
+   "title": "71. Seasonal cycle of carbon dioxide (XCO2) over Whole globe",
+   "fig": "Indicator: seasonal amplitude (highest monthly climatology minus lowest) · Place: Whole globe · Period: 2003–2014 · Value: 3.66 ppm, peaking in May (387.08 ppm) and lowest in August (383.42 ppm).",
+   "formula": "A = max(clim) − min(clim) = 387.08 − 383.42 = 3.66 ppm; clim(m) = the mean of every value falling in calendar month m across the 12 years (144 months available).",
+   "concl": "Column carbon dioxide (XCO2) over Whole globe swings by 3.66 ppm between May and August, which is 0.9% of the annual level; so comparing two different months without matching the calendar month would confuse the season with the trend."
+  },
+  {
+   "id": "an-72",
+   "title": "72. Seasonal cycle of methane (XCH4) over Whole globe",
+   "fig": "Indicator: seasonal amplitude (highest monthly climatology minus lowest) · Place: Whole globe · Period: 2003–2014 · Value: 24.97 ppb, peaking in August (1,780.82 ppb) and lowest in January (1,755.85 ppb).",
+   "formula": "A = max(clim) − min(clim) = 1,780.82 − 1,755.85 = 24.97 ppb; clim(m) = the mean of every value falling in calendar month m across the 12 years (144 months available).",
+   "concl": "Column methane (XCH4) over Whole globe swings by 24.97 ppb between August and January, which is 1.4% of the annual level; so comparing two different months without matching the calendar month would confuse the season with the trend."
+  },
+  {
+   "id": "an-73",
+   "title": "73. Highest monthly global mean of carbon dioxide (XCO2)",
+   "fig": "Indicator: highest area-weighted global monthly mean · Place: whole globe · Month: 2014-05 · Value: 399.20 ppm.",
+   "formula": "argmax over 144 monthly means = 399.20 ppm in 2014-05; the full-year 2014 mean is 396.82 ppm.",
+   "concl": "The peak of 399.20 ppm in 2014-05 sits at the northern seasonal maximum and is 26.67 ppm above the lowest month on record (372.54 ppm in 2003-08); part of that gap is seasonal, part is the rising trend."
+  },
+  {
+   "id": "an-74",
+   "title": "74. Lowest monthly global mean of carbon dioxide (XCO2)",
+   "fig": "Indicator: lowest area-weighted global monthly mean · Place: whole globe · Month: 2003-08 · Value: 372.54 ppm.",
+   "formula": "argmin over 144 monthly means = 372.54 ppm in 2003-08; the 2003 annual mean is 374.58 ppm.",
+   "concl": "The lowest value (372.54 ppm) belongs to 2003-08, the start of the record, confirming that the rising trend dominates seasonality across distant months; the gap to the peak equals about 13.1 years of the current trend."
+  },
+  {
+   "id": "an-75",
+   "title": "75. Highest monthly global mean of methane (XCH4)",
+   "fig": "Indicator: highest area-weighted global monthly mean · Place: whole globe · Month: 2014-09 · Value: 1,813.93 ppb.",
+   "formula": "argmax over 144 monthly means = 1,813.93 ppb in 2014-09; the full-year 2014 mean is 1,802.58 ppb.",
+   "concl": "The peak of 1,813.93 ppb in 2014-09 sits at the northern seasonal maximum and is 97.97 ppb above the lowest month on record (1,715.96 ppb in 2003-01); part of that gap is seasonal, part is the rising trend."
+  },
+  {
+   "id": "an-76",
+   "title": "76. Lowest monthly global mean of methane (XCH4)",
+   "fig": "Indicator: lowest area-weighted global monthly mean · Place: whole globe · Month: 2003-01 · Value: 1,715.96 ppb.",
+   "formula": "argmin over 144 monthly means = 1,715.96 ppb in 2003-01; the 2003 annual mean is 1,741.34 ppb.",
+   "concl": "The lowest value (1,715.96 ppb) belongs to 2003-01, the start of the record, confirming that the rising trend dominates seasonality across distant months; the gap to the peak equals about 17.4 years of the current trend."
+  },
+  {
+   "id": "an-77",
+   "title": "77. Year-on-year change in carbon dioxide (XCO2) over Whole globe, 2003→2004",
+   "fig": "Indicator: annual mean of one year minus the previous year · Place: Whole globe · Year: 2004 · Value: +1.49 ppm (+0.40%).",
+   "formula": "Δ = μ(2004) − μ(2003) = 376.07 − 374.58 = +1.49 ppm, i.e. +0.40%.",
+   "concl": "The level above Whole globe moved +1.49 ppm in one year against +1.49 ppm globally in the same year; the difference between the two (+0.00 ppm) mainly reflects transport variability and sampling, not a sudden local emission."
+  },
+  {
+   "id": "an-78",
+   "title": "78. Year-on-year change in carbon dioxide (XCO2) over Whole globe, 2007→2008",
+   "fig": "Indicator: annual mean of one year minus the previous year · Place: Whole globe · Year: 2008 · Value: +2.10 ppm (+0.55%).",
+   "formula": "Δ = μ(2008) − μ(2007) = 384.22 − 382.12 = +2.10 ppm, i.e. +0.55%.",
+   "concl": "The level above Whole globe moved +2.10 ppm in one year against +2.10 ppm globally in the same year; the difference between the two (+0.00 ppm) mainly reflects transport variability and sampling, not a sudden local emission."
+  },
+  {
+   "id": "an-79",
+   "title": "79. Year-on-year change in carbon dioxide (XCO2) over Whole globe, 2008→2009",
+   "fig": "Indicator: annual mean of one year minus the previous year · Place: Whole globe · Year: 2009 · Value: +1.84 ppm (+0.48%).",
+   "formula": "Δ = μ(2009) − μ(2008) = 386.06 − 384.22 = +1.84 ppm, i.e. +0.48%.",
+   "concl": "The level above Whole globe moved +1.84 ppm in one year against +1.84 ppm globally in the same year; the difference between the two (+0.00 ppm) mainly reflects transport variability and sampling, not a sudden local emission."
+  },
+  {
+   "id": "an-80",
+   "title": "80. Year-on-year change in carbon dioxide (XCO2) over Whole globe, 2009→2010",
+   "fig": "Indicator: annual mean of one year minus the previous year · Place: Whole globe · Year: 2010 · Value: +2.20 ppm (+0.57%).",
+   "formula": "Δ = μ(2010) − μ(2009) = 388.26 − 386.06 = +2.20 ppm, i.e. +0.57%.",
+   "concl": "The level above Whole globe moved +2.20 ppm in one year against +2.20 ppm globally in the same year; the difference between the two (+0.00 ppm) mainly reflects transport variability and sampling, not a sudden local emission."
+  },
+  {
+   "id": "an-81",
+   "title": "81. Year-on-year change in carbon dioxide (XCO2) over Whole globe, 2010→2011",
+   "fig": "Indicator: annual mean of one year minus the previous year · Place: Whole globe · Year: 2011 · Value: +1.84 ppm (+0.47%).",
+   "formula": "Δ = μ(2011) − μ(2010) = 390.10 − 388.26 = +1.84 ppm, i.e. +0.47%.",
+   "concl": "The level above Whole globe moved +1.84 ppm in one year against +1.84 ppm globally in the same year; the difference between the two (+0.00 ppm) mainly reflects transport variability and sampling, not a sudden local emission."
+  },
+  {
+   "id": "an-82",
+   "title": "82. Year-on-year change in carbon dioxide (XCO2) over Whole globe, 2012→2013",
+   "fig": "Indicator: annual mean of one year minus the previous year · Place: Whole globe · Year: 2013 · Value: +2.78 ppm (+0.71%).",
+   "formula": "Δ = μ(2013) − μ(2012) = 395.12 − 392.34 = +2.78 ppm, i.e. +0.71%.",
+   "concl": "The level above Whole globe moved +2.78 ppm in one year against +2.78 ppm globally in the same year; the difference between the two (+0.00 ppm) mainly reflects transport variability and sampling, not a sudden local emission."
+  },
+  {
+   "id": "an-83",
+   "title": "83. Year-on-year change in carbon dioxide (XCO2) over Whole globe, 2013→2014",
+   "fig": "Indicator: annual mean of one year minus the previous year · Place: Whole globe · Year: 2014 · Value: +1.71 ppm (+0.43%).",
+   "formula": "Δ = μ(2014) − μ(2013) = 396.82 − 395.12 = +1.71 ppm, i.e. +0.43%.",
+   "concl": "The level above Whole globe moved +1.71 ppm in one year against +1.71 ppm globally in the same year; the difference between the two (+0.00 ppm) mainly reflects transport variability and sampling, not a sudden local emission."
+  },
+  {
+   "id": "an-84",
+   "title": "84. Carbon dioxide (xco2) level across the three instrument eras",
+   "fig": "Indicator: global mean per instrument era · Place: whole globe · Periods: 2003–2008 (SCIAMACHY), 2009–2011 (overlap), 2012–2014 (GOSAT) · Values: 379.20 / 388.14 / 394.76 ppm.",
+   "formula": "μ(era) = mean of the monthly global means inside the period: SCIAMACHY 379.20 ppm, overlap 388.14 ppm, GOSAT 394.76 ppm; total difference 15.57 ppm over 11 years.",
+   "concl": "The rise from 379.20 to 394.76 ppm equals 1.42 ppm/year, close to the fitted linear trend (2.04 ppm/year), so most of the era difference is time itself rather than an instrument jump."
+  },
+  {
+   "id": "an-85",
+   "title": "85. Step test at the instrument change for carbon dioxide (XCO2)",
+   "fig": "Indicator: mean residual from the linear fit per era · Place: whole globe · Periods: 2003–2008 / 2009–2011 / 2012–2014 · Values: -0.020 / -0.236 / +0.277 ppm.",
+   "formula": "rᵢ = aᵢ − (α + β·tᵢ), then r̄(era) = mean of rᵢ inside the era = -0.020, then -0.236, then +0.277 ppm.",
+   "concl": "The largest step between eras is 0.513 ppm between the overlap and GOSAT, smaller than the median retrieval standard error (0.68 ppm), so there is no strong evidence of a systematic step."
+  },
+  {
+   "id": "an-86",
+   "title": "86. Methane (xch4) level across the three instrument eras",
+   "fig": "Indicator: global mean per instrument era · Place: whole globe · Periods: 2003–2008 (SCIAMACHY), 2009–2011 (overlap), 2012–2014 (GOSAT) · Values: 1,753.58 / 1,778.28 / 1,795.91 ppb.",
+   "formula": "μ(era) = mean of the monthly global means inside the period: SCIAMACHY 1,753.58 ppb, overlap 1,778.28 ppb, GOSAT 1,795.91 ppb; total difference 42.33 ppb over 11 years.",
+   "concl": "The rise from 1,753.58 to 1,795.91 ppb equals 3.85 ppb/year, close to the fitted linear trend (5.62 ppb/year), so most of the era difference is time itself rather than an instrument jump."
+  },
+  {
+   "id": "an-87",
+   "title": "87. Step test at the instrument change for methane (XCH4)",
+   "fig": "Indicator: mean residual from the linear fit per era · Place: whole globe · Periods: 2003–2008 / 2009–2011 / 2012–2014 · Values: +0.091 / -0.483 / +0.302 ppb.",
+   "formula": "rᵢ = aᵢ − (α + β·tᵢ), then r̄(era) = mean of rᵢ inside the era = +0.091, then -0.483, then +0.302 ppb.",
+   "concl": "The largest step between eras is 0.786 ppb between the overlap and GOSAT, smaller than the median retrieval standard error (7.59 ppb), so there is no strong evidence of a systematic step."
+  },
+  {
+   "id": "an-88",
+   "title": "88. Linear trend in carbon dioxide (XCO2) over Africa, 2003–2014",
+   "fig": "Indicator: deseasonalised linear trend · Place: Africa · Period: 2003-01 to 2014-12 (144 monthly means) · Value: +2.07 ppm/year (R²=0.989, standard error 0.018).",
+   "formula": "β = Σ(tᵢ−t̄)(aᵢ−ā) / Σ(tᵢ−t̄)² = +2.07 ppm/year, where aᵢ = xᵢ − the mean of the same calendar month, t̄ = 2008.96, and n = 144.",
+   "concl": "At this rate the column above Africa gained about 22.72 ppm over 11 years, about as fast as the global mean (+2.04 ppm/year), a difference of +0.03 ppm/year; R²=0.989 means the straight line explains most of the variance left after removing seasonality."
+  },
+  {
+   "id": "an-89",
+   "title": "89. Linear trend in carbon dioxide (XCO2) over Europe, 2003–2014",
+   "fig": "Indicator: deseasonalised linear trend · Place: Europe · Period: 2003-01 to 2014-12 (144 monthly means) · Value: +2.07 ppm/year (R²=0.989, standard error 0.019).",
+   "formula": "β = Σ(tᵢ−t̄)(aᵢ−ā) / Σ(tᵢ−t̄)² = +2.07 ppm/year, where aᵢ = xᵢ − the mean of the same calendar month, t̄ = 2008.96, and n = 144.",
+   "concl": "At this rate the column above Europe gained about 22.82 ppm over 11 years, about as fast as the global mean (+2.04 ppm/year), a difference of +0.04 ppm/year; R²=0.989 means the straight line explains most of the variance left after removing seasonality."
+  },
+  {
+   "id": "an-90",
+   "title": "90. Linear trend in carbon dioxide (XCO2) over Asia, 2003–2014",
+   "fig": "Indicator: deseasonalised linear trend · Place: Asia · Period: 2003-01 to 2014-12 (144 monthly means) · Value: +2.04 ppm/year (R²=0.989, standard error 0.018).",
+   "formula": "β = Σ(tᵢ−t̄)(aᵢ−ā) / Σ(tᵢ−t̄)² = +2.04 ppm/year, where aᵢ = xᵢ − the mean of the same calendar month, t̄ = 2008.96, and n = 144.",
+   "concl": "At this rate the column above Asia gained about 22.40 ppm over 11 years, about as fast as the global mean (+2.04 ppm/year), a difference of +0.00 ppm/year; R²=0.989 means the straight line explains most of the variance left after removing seasonality."
+  },
+  {
+   "id": "an-91",
+   "title": "91. Linear trend in carbon dioxide (XCO2) over North America, 2003–2014",
+   "fig": "Indicator: deseasonalised linear trend · Place: North America · Period: 2003-01 to 2014-12 (144 monthly means) · Value: +2.08 ppm/year (R²=0.989, standard error 0.018).",
+   "formula": "β = Σ(tᵢ−t̄)(aᵢ−ā) / Σ(tᵢ−t̄)² = +2.08 ppm/year, where aᵢ = xᵢ − the mean of the same calendar month, t̄ = 2008.96, and n = 144.",
+   "concl": "At this rate the column above North America gained about 22.91 ppm over 11 years, about as fast as the global mean (+2.04 ppm/year), a difference of +0.05 ppm/year; R²=0.989 means the straight line explains most of the variance left after removing seasonality."
+  },
+  {
+   "id": "an-92",
+   "title": "92. Linear trend in carbon dioxide (XCO2) over South America, 2003–2014",
+   "fig": "Indicator: deseasonalised linear trend · Place: South America · Period: 2003-01 to 2014-12 (144 monthly means) · Value: +2.06 ppm/year (R²=0.986, standard error 0.020).",
+   "formula": "β = Σ(tᵢ−t̄)(aᵢ−ā) / Σ(tᵢ−t̄)² = +2.06 ppm/year, where aᵢ = xᵢ − the mean of the same calendar month, t̄ = 2008.96, and n = 144.",
+   "concl": "At this rate the column above South America gained about 22.65 ppm over 11 years, about as fast as the global mean (+2.04 ppm/year), a difference of +0.02 ppm/year; R²=0.986 means the straight line explains most of the variance left after removing seasonality."
+  },
+  {
+   "id": "an-93",
+   "title": "93. Linear trend in carbon dioxide (XCO2) over Oceania, 2003–2014",
+   "fig": "Indicator: deseasonalised linear trend · Place: Oceania · Period: 2003-01 to 2014-12 (144 monthly means) · Value: +1.95 ppm/year (R²=0.989, standard error 0.017).",
+   "formula": "β = Σ(tᵢ−t̄)(aᵢ−ā) / Σ(tᵢ−t̄)² = +1.95 ppm/year, where aᵢ = xᵢ − the mean of the same calendar month, t̄ = 2008.96, and n = 144.",
+   "concl": "At this rate the column above Oceania gained about 21.47 ppm over 11 years, slower the global mean (+2.04 ppm/year), a difference of -0.08 ppm/year; R²=0.989 means the straight line explains most of the variance left after removing seasonality."
+  },
+  {
+   "id": "an-94",
+   "title": "94. Annual mean carbon dioxide (XCO2) over Tropics, 2014",
+   "fig": "Indicator: annual mean column carbon dioxide (XCO2) · Place: Tropics (720 grid cells of 5°×5°) · Year: 2014 · Value: 396.84 ppm from 12 monthly means and 3,092 valid cell-months.",
+   "formula": "μ = Σ(xᵢ·cos φᵢ)/Σ(cos φᵢ) over valid cells = 396.84 ppm; 12 of 12 months have data, 3,092 valid cell-months in the year.",
+   "concl": "The 2014 mean over Tropics was 396.84 ppm, +0.02 ppm (+0.01%) above the global mean for the same year (396.82 ppm); that gap is not larger than the median retrieval standard error (0.68 ppm)."
+  },
+  {
+   "id": "an-95",
+   "title": "95. Annual mean carbon dioxide (XCO2) over Northern mid-latitudes, 2014",
+   "fig": "Indicator: annual mean column carbon dioxide (XCO2) · Place: Northern mid-latitudes (432 grid cells of 5°×5°) · Year: 2014 · Value: 397.52 ppm from 12 monthly means and 1,755 valid cell-months.",
+   "formula": "μ = Σ(xᵢ·cos φᵢ)/Σ(cos φᵢ) over valid cells = 397.52 ppm; 12 of 12 months have data, 1,755 valid cell-months in the year.",
+   "concl": "The 2014 mean over Northern mid-latitudes was 397.52 ppm, +0.70 ppm (+0.18%) above the global mean for the same year (396.82 ppm); that gap is larger than the median retrieval standard error (0.68 ppm)."
+  },
+  {
+   "id": "an-96",
+   "title": "96. Annual mean carbon dioxide (XCO2) over Southern mid-latitudes, 2014",
+   "fig": "Indicator: annual mean column carbon dioxide (XCO2) · Place: Southern mid-latitudes (432 grid cells of 5°×5°) · Year: 2014 · Value: 395.28 ppm from 12 monthly means and 485 valid cell-months.",
+   "formula": "μ = Σ(xᵢ·cos φᵢ)/Σ(cos φᵢ) over valid cells = 395.28 ppm; 12 of 12 months have data, 485 valid cell-months in the year.",
+   "concl": "The 2014 mean over Southern mid-latitudes was 395.28 ppm, -1.54 ppm (-0.39%) below the global mean for the same year (396.82 ppm); that gap is larger than the median retrieval standard error (0.68 ppm)."
+  },
+  {
+   "id": "an-97",
+   "title": "97. Annual mean carbon dioxide (XCO2) over Arctic, 2014",
+   "fig": "Indicator: annual mean column carbon dioxide (XCO2) · Place: Arctic (360 grid cells of 5°×5°) · Year: 2014 · Value: 395.58 ppm from 6 monthly means and 189 valid cell-months.",
+   "formula": "μ = Σ(xᵢ·cos φᵢ)/Σ(cos φᵢ) over valid cells = 395.58 ppm; 6 of 12 months have data, 189 valid cell-months in the year.",
+   "concl": "The 2014 mean over Arctic was 395.58 ppm, -1.24 ppm (-0.31%) below the global mean for the same year (396.82 ppm); that gap is larger than the median retrieval standard error (0.68 ppm)."
+  },
+  {
+   "id": "an-98",
+   "title": "98. Annual mean carbon dioxide (XCO2) over Northern Hemisphere, 2014",
+   "fig": "Indicator: annual mean column carbon dioxide (XCO2) · Place: Northern Hemisphere (1296 grid cells of 5°×5°) · Year: 2014 · Value: 397.40 ppm from 12 monthly means and 4,030 valid cell-months.",
+   "formula": "μ = Σ(xᵢ·cos φᵢ)/Σ(cos φᵢ) over valid cells = 397.40 ppm; 12 of 12 months have data, 4,030 valid cell-months in the year.",
+   "concl": "The 2014 mean over Northern Hemisphere was 397.40 ppm, +0.58 ppm (+0.15%) above the global mean for the same year (396.82 ppm); that gap is not larger than the median retrieval standard error (0.68 ppm)."
+  },
+  {
+   "id": "an-99",
+   "title": "99. Annual mean carbon dioxide (XCO2) over Southern Hemisphere, 2014",
+   "fig": "Indicator: annual mean column carbon dioxide (XCO2) · Place: Southern Hemisphere (1296 grid cells of 5°×5°) · Year: 2014 · Value: 395.87 ppm from 12 monthly means and 2,377 valid cell-months.",
+   "formula": "μ = Σ(xᵢ·cos φᵢ)/Σ(cos φᵢ) over valid cells = 395.87 ppm; 12 of 12 months have data, 2,377 valid cell-months in the year.",
+   "concl": "The 2014 mean over Southern Hemisphere was 395.87 ppm, -0.96 ppm (-0.24%) below the global mean for the same year (396.82 ppm); that gap is larger than the median retrieval standard error (0.68 ppm)."
+  },
+  {
+   "id": "an-100",
+   "title": "100. Annual mean methane (XCH4) over Antarctica, 2014",
+   "fig": "Indicator: annual mean column methane (XCH4) · Place: Antarctica (360 grid cells of 5°×5°) · Year: 2014 · Value: 1,677.71 ppb from 8 monthly means and 615 valid cell-months.",
+   "formula": "μ = Σ(xᵢ·cos φᵢ)/Σ(cos φᵢ) over valid cells = 1,677.71 ppb; 8 of 12 months have data, 615 valid cell-months in the year.",
+   "concl": "The 2014 mean over Antarctica was 1,677.71 ppb, -124.87 ppb (-6.93%) below the global mean for the same year (1,802.58 ppb); that gap is larger than the median retrieval standard error (7.59 ppb)."
+  },
+  {
+   "id": "an-101",
+   "title": "101. Annual mean carbon dioxide (XCO2) over Pacific Ocean, 2014",
+   "fig": "Indicator: annual mean column carbon dioxide (XCO2) · Place: Pacific Ocean (256 grid cells of 5°×5°) · Year: 2014 · Value: 396.93 ppm from 12 monthly means and 1,001 valid cell-months.",
+   "formula": "μ = Σ(xᵢ·cos φᵢ)/Σ(cos φᵢ) over valid cells = 396.93 ppm; 12 of 12 months have data, 1,001 valid cell-months in the year.",
+   "concl": "The 2014 mean over Pacific Ocean was 396.93 ppm, +0.11 ppm (+0.03%) above the global mean for the same year (396.82 ppm); that gap is not larger than the median retrieval standard error (0.68 ppm)."
+  },
+  {
+   "id": "an-102",
+   "title": "102. Annual mean carbon dioxide (XCO2) over Atlantic Ocean, 2014",
+   "fig": "Indicator: annual mean column carbon dioxide (XCO2) · Place: Atlantic Ocean (160 grid cells of 5°×5°) · Year: 2014 · Value: 396.44 ppm from 12 monthly means and 592 valid cell-months.",
+   "formula": "μ = Σ(xᵢ·cos φᵢ)/Σ(cos φᵢ) over valid cells = 396.44 ppm; 12 of 12 months have data, 592 valid cell-months in the year.",
+   "concl": "The 2014 mean over Atlantic Ocean was 396.44 ppm, -0.38 ppm (-0.10%) below the global mean for the same year (396.82 ppm); that gap is not larger than the median retrieval standard error (0.68 ppm)."
+  },
+  {
+   "id": "an-103",
+   "title": "103. Annual mean carbon dioxide (XCO2) over Indian Ocean, 2014",
+   "fig": "Indicator: annual mean column carbon dioxide (XCO2) · Place: Indian Ocean (120 grid cells of 5°×5°) · Year: 2014 · Value: 396.97 ppm from 12 monthly means and 406 valid cell-months.",
+   "formula": "μ = Σ(xᵢ·cos φᵢ)/Σ(cos φᵢ) over valid cells = 396.97 ppm; 12 of 12 months have data, 406 valid cell-months in the year.",
+   "concl": "The 2014 mean over Indian Ocean was 396.97 ppm, +0.14 ppm (+0.04%) above the global mean for the same year (396.82 ppm); that gap is not larger than the median retrieval standard error (0.68 ppm)."
+  },
+  {
+   "id": "an-104",
+   "title": "104. Annual mean carbon dioxide (XCO2) over Beijing, 2014",
+   "fig": "Indicator: annual mean column carbon dioxide (XCO2) · Place: Beijing (1 grid cells of 5°×5°) · Year: 2014 · Value: 398.83 ppm from 12 monthly means and 12 valid cell-months.",
+   "formula": "μ = Σ(xᵢ·cos φᵢ)/Σ(cos φᵢ) over valid cells = 398.83 ppm; 12 of 12 months have data, 12 valid cell-months in the year.",
+   "concl": "The 2014 mean over Beijing was 398.83 ppm, +2.00 ppm (+0.51%) above the global mean for the same year (396.82 ppm); that gap is larger than the median retrieval standard error (0.68 ppm)."
+  },
+  {
+   "id": "an-105",
+   "title": "105. Annual mean carbon dioxide (XCO2) over Delhi, 2014",
+   "fig": "Indicator: annual mean column carbon dioxide (XCO2) · Place: Delhi (1 grid cells of 5°×5°) · Year: 2014 · Value: 398.59 ppm from 10 monthly means and 10 valid cell-months.",
+   "formula": "μ = Σ(xᵢ·cos φᵢ)/Σ(cos φᵢ) over valid cells = 398.59 ppm; 10 of 12 months have data, 10 valid cell-months in the year.",
+   "concl": "The 2014 mean over Delhi was 398.59 ppm, +1.77 ppm (+0.45%) above the global mean for the same year (396.82 ppm); that gap is larger than the median retrieval standard error (0.68 ppm)."
+  },
+  {
+   "id": "an-106",
+   "title": "106. Annual mean carbon dioxide (XCO2) over Tokyo, 2014",
+   "fig": "Indicator: annual mean column carbon dioxide (XCO2) · Place: Tokyo (1 grid cells of 5°×5°) · Year: 2014 · Value: 398.70 ppm from 9 monthly means and 9 valid cell-months.",
+   "formula": "μ = Σ(xᵢ·cos φᵢ)/Σ(cos φᵢ) over valid cells = 398.70 ppm; 9 of 12 months have data, 9 valid cell-months in the year.",
+   "concl": "The 2014 mean over Tokyo was 398.70 ppm, +1.87 ppm (+0.47%) above the global mean for the same year (396.82 ppm); that gap is larger than the median retrieval standard error (0.68 ppm)."
+  },
+  {
+   "id": "an-107",
+   "title": "107. Annual mean carbon dioxide (XCO2) over Jakarta, 2014",
+   "fig": "Indicator: annual mean column carbon dioxide (XCO2) · Place: Jakarta (1 grid cells of 5°×5°) · Year: 2014 · Value: 396.90 ppm from 5 monthly means and 5 valid cell-months.",
+   "formula": "μ = Σ(xᵢ·cos φᵢ)/Σ(cos φᵢ) over valid cells = 396.90 ppm; 5 of 12 months have data, 5 valid cell-months in the year.",
+   "concl": "The 2014 mean over Jakarta was 396.90 ppm, +0.08 ppm (+0.02%) above the global mean for the same year (396.82 ppm); that gap is not larger than the median retrieval standard error (0.68 ppm)."
+  },
+  {
+   "id": "an-108",
+   "title": "108. Annual mean carbon dioxide (XCO2) over Moscow, 2014",
+   "fig": "Indicator: annual mean column carbon dioxide (XCO2) · Place: Moscow (1 grid cells of 5°×5°) · Year: 2014 · Value: 397.35 ppm from 4 monthly means and 4 valid cell-months.",
+   "formula": "μ = Σ(xᵢ·cos φᵢ)/Σ(cos φᵢ) over valid cells = 397.35 ppm; 4 of 12 months have data, 4 valid cell-months in the year.",
+   "concl": "The 2014 mean over Moscow was 397.35 ppm, +0.52 ppm (+0.13%) above the global mean for the same year (396.82 ppm); that gap is not larger than the median retrieval standard error (0.68 ppm)."
+  },
+  {
+   "id": "an-109",
+   "title": "109. Annual mean carbon dioxide (XCO2) over London, 2014",
+   "fig": "Indicator: annual mean column carbon dioxide (XCO2) · Place: London (1 grid cells of 5°×5°) · Year: 2014 · Value: 400.29 ppm from 3 monthly means and 3 valid cell-months.",
+   "formula": "μ = Σ(xᵢ·cos φᵢ)/Σ(cos φᵢ) over valid cells = 400.29 ppm; 3 of 12 months have data, 3 valid cell-months in the year.",
+   "concl": "The 2014 mean over London was 400.29 ppm, +3.47 ppm (+0.87%) above the global mean for the same year (396.82 ppm); that gap is larger than the median retrieval standard error (0.68 ppm)."
+  },
+  {
+   "id": "an-110",
+   "title": "110. Annual mean carbon dioxide (XCO2) over Lagos, 2014",
+   "fig": "Indicator: annual mean column carbon dioxide (XCO2) · Place: Lagos (1 grid cells of 5°×5°) · Year: 2014 · Value: 398.12 ppm from 4 monthly means and 4 valid cell-months.",
+   "formula": "μ = Σ(xᵢ·cos φᵢ)/Σ(cos φᵢ) over valid cells = 398.12 ppm; 4 of 12 months have data, 4 valid cell-months in the year.",
+   "concl": "The 2014 mean over Lagos was 398.12 ppm, +1.30 ppm (+0.33%) above the global mean for the same year (396.82 ppm); that gap is larger than the median retrieval standard error (0.68 ppm)."
+  },
+  {
+   "id": "an-111",
+   "title": "111. Annual mean carbon dioxide (XCO2) over Nairobi, 2014",
+   "fig": "Indicator: annual mean column carbon dioxide (XCO2) · Place: Nairobi (1 grid cells of 5°×5°) · Year: 2014 · Value: 397.57 ppm from 6 monthly means and 6 valid cell-months.",
+   "formula": "μ = Σ(xᵢ·cos φᵢ)/Σ(cos φᵢ) over valid cells = 397.57 ppm; 6 of 12 months have data, 6 valid cell-months in the year.",
+   "concl": "The 2014 mean over Nairobi was 397.57 ppm, +0.75 ppm (+0.19%) above the global mean for the same year (396.82 ppm); that gap is larger than the median retrieval standard error (0.68 ppm)."
+  },
+  {
+   "id": "an-112",
+   "title": "112. Annual mean carbon dioxide (XCO2) over Johannesburg, 2014",
+   "fig": "Indicator: annual mean column carbon dioxide (XCO2) · Place: Johannesburg (1 grid cells of 5°×5°) · Year: 2014 · Value: 396.36 ppm from 11 monthly means and 11 valid cell-months.",
+   "formula": "μ = Σ(xᵢ·cos φᵢ)/Σ(cos φᵢ) over valid cells = 396.36 ppm; 11 of 12 months have data, 11 valid cell-months in the year.",
+   "concl": "The 2014 mean over Johannesburg was 396.36 ppm, -0.46 ppm (-0.12%) below the global mean for the same year (396.82 ppm); that gap is not larger than the median retrieval standard error (0.68 ppm)."
+  },
+  {
+   "id": "an-113",
+   "title": "113. Annual mean carbon dioxide (XCO2) over Sao Paulo, 2014",
+   "fig": "Indicator: annual mean column carbon dioxide (XCO2) · Place: Sao Paulo (1 grid cells of 5°×5°) · Year: 2014 · Value: 395.60 ppm from 8 monthly means and 8 valid cell-months.",
+   "formula": "μ = Σ(xᵢ·cos φᵢ)/Σ(cos φᵢ) over valid cells = 395.60 ppm; 8 of 12 months have data, 8 valid cell-months in the year.",
+   "concl": "The 2014 mean over Sao Paulo was 395.60 ppm, -1.22 ppm (-0.31%) below the global mean for the same year (396.82 ppm); that gap is larger than the median retrieval standard error (0.68 ppm)."
+  },
+  {
+   "id": "an-114",
+   "title": "114. Annual mean carbon dioxide (XCO2) over New York, 2014",
+   "fig": "Indicator: annual mean column carbon dioxide (XCO2) · Place: New York (1 grid cells of 5°×5°) · Year: 2014 · Value: 400.41 ppm from 5 monthly means and 5 valid cell-months.",
+   "formula": "μ = Σ(xᵢ·cos φᵢ)/Σ(cos φᵢ) over valid cells = 400.41 ppm; 5 of 12 months have data, 5 valid cell-months in the year.",
+   "concl": "The 2014 mean over New York was 400.41 ppm, +3.58 ppm (+0.90%) above the global mean for the same year (396.82 ppm); that gap is larger than the median retrieval standard error (0.68 ppm)."
+  },
+  {
+   "id": "an-115",
+   "title": "115. Annual mean carbon dioxide (XCO2) over Riyadh, 2014",
+   "fig": "Indicator: annual mean column carbon dioxide (XCO2) · Place: Riyadh (1 grid cells of 5°×5°) · Year: 2014 · Value: 398.45 ppm from 9 monthly means and 9 valid cell-months.",
+   "formula": "μ = Σ(xᵢ·cos φᵢ)/Σ(cos φᵢ) over valid cells = 398.45 ppm; 9 of 12 months have data, 9 valid cell-months in the year.",
+   "concl": "The 2014 mean over Riyadh was 398.45 ppm, +1.63 ppm (+0.41%) above the global mean for the same year (396.82 ppm); that gap is larger than the median retrieval standard error (0.68 ppm)."
+  },
+  {
+   "id": "an-116",
+   "title": "116. Annual mean carbon dioxide (XCO2) over Dubai, 2014",
+   "fig": "Indicator: annual mean column carbon dioxide (XCO2) · Place: Dubai (1 grid cells of 5°×5°) · Year: 2014 · Value: 399.97 ppm from 11 monthly means and 11 valid cell-months.",
+   "formula": "μ = Σ(xᵢ·cos φᵢ)/Σ(cos φᵢ) over valid cells = 399.97 ppm; 11 of 12 months have data, 11 valid cell-months in the year.",
+   "concl": "The 2014 mean over Dubai was 399.97 ppm, +3.14 ppm (+0.79%) above the global mean for the same year (396.82 ppm); that gap is larger than the median retrieval standard error (0.68 ppm)."
+  },
+  {
+   "id": "an-117",
+   "title": "117. Annual mean carbon dioxide (XCO2) over Baghdad, 2014",
+   "fig": "Indicator: annual mean column carbon dioxide (XCO2) · Place: Baghdad (1 grid cells of 5°×5°) · Year: 2014 · Value: 398.51 ppm from 10 monthly means and 10 valid cell-months.",
+   "formula": "μ = Σ(xᵢ·cos φᵢ)/Σ(cos φᵢ) over valid cells = 398.51 ppm; 10 of 12 months have data, 10 valid cell-months in the year.",
+   "concl": "The 2014 mean over Baghdad was 398.51 ppm, +1.68 ppm (+0.42%) above the global mean for the same year (396.82 ppm); that gap is larger than the median retrieval standard error (0.68 ppm)."
+  },
+  {
+   "id": "an-118",
+   "title": "118. Annual mean carbon dioxide (XCO2) over Mexico City, 2014",
+   "fig": "Indicator: annual mean column carbon dioxide (XCO2) · Place: Mexico City (1 grid cells of 5°×5°) · Year: 2014 · Value: 397.66 ppm from 4 monthly means and 4 valid cell-months.",
+   "formula": "μ = Σ(xᵢ·cos φᵢ)/Σ(cos φᵢ) over valid cells = 397.66 ppm; 4 of 12 months have data, 4 valid cell-months in the year.",
+   "concl": "The 2014 mean over Mexico City was 397.66 ppm, +0.84 ppm (+0.21%) above the global mean for the same year (396.82 ppm); that gap is larger than the median retrieval standard error (0.68 ppm)."
+  },
+  {
+   "id": "an-119",
+   "title": "119. Annual mean carbon dioxide (XCO2) over Sydney, 2014",
+   "fig": "Indicator: annual mean column carbon dioxide (XCO2) · Place: Sydney (1 grid cells of 5°×5°) · Year: 2014 · Value: 394.74 ppm from 9 monthly means and 9 valid cell-months.",
+   "formula": "μ = Σ(xᵢ·cos φᵢ)/Σ(cos φᵢ) over valid cells = 394.74 ppm; 9 of 12 months have data, 9 valid cell-months in the year.",
+   "concl": "The 2014 mean over Sydney was 394.74 ppm, -2.09 ppm (-0.53%) below the global mean for the same year (396.82 ppm); that gap is larger than the median retrieval standard error (0.68 ppm)."
+  },
+  {
+   "id": "an-120",
+   "title": "120. Linear trend in carbon dioxide (XCO2) over Beijing, 2003–2014",
+   "fig": "Indicator: deseasonalised linear trend · Place: Beijing · Period: 2003-01 to 2014-12 (144 monthly means) · Value: +2.10 ppm/year (R²=0.965, standard error 0.033).",
+   "formula": "β = Σ(tᵢ−t̄)(aᵢ−ā) / Σ(tᵢ−t̄)² = +2.10 ppm/year, where aᵢ = xᵢ − the mean of the same calendar month, t̄ = 2008.96, and n = 144.",
+   "concl": "At this rate the column above Beijing gained about 23.12 ppm over 11 years, faster the global mean (+2.04 ppm/year), a difference of +0.07 ppm/year; R²=0.965 means the straight line explains most of the variance left after removing seasonality."
+  },
+  {
+   "id": "an-121",
+   "title": "121. Linear trend in carbon dioxide (XCO2) over Delhi, 2003–2014",
+   "fig": "Indicator: deseasonalised linear trend · Place: Delhi · Period: 2003-01 to 2014-12 (133 monthly means) · Value: +2.00 ppm/year (R²=0.939, standard error 0.044).",
+   "formula": "β = Σ(tᵢ−t̄)(aᵢ−ā) / Σ(tᵢ−t̄)² = +2.00 ppm/year, where aᵢ = xᵢ − the mean of the same calendar month, t̄ = 2008.96, and n = 133.",
+   "concl": "At this rate the column above Delhi gained about 21.95 ppm over 11 years, about as fast as the global mean (+2.04 ppm/year), a difference of -0.04 ppm/year; R²=0.939 means the straight line explains most of the variance left after removing seasonality."
+  },
+  {
+   "id": "an-122",
+   "title": "122. Linear trend in carbon dioxide (XCO2) over Lagos, 2003–2014",
+   "fig": "Indicator: deseasonalised linear trend · Place: Lagos · Period: 2003-01 to 2014-12 (81 monthly means) · Value: +1.92 ppm/year (R²=0.889, standard error 0.076).",
+   "formula": "β = Σ(tᵢ−t̄)(aᵢ−ā) / Σ(tᵢ−t̄)² = +1.92 ppm/year, where aᵢ = xᵢ − the mean of the same calendar month, t̄ = 2008.96, and n = 81.",
+   "concl": "At this rate the column above Lagos gained about 21.13 ppm over 11 years, slower the global mean (+2.04 ppm/year), a difference of -0.11 ppm/year; R²=0.889 means the straight line explains most of the variance left after removing seasonality."
+  },
+  {
+   "id": "an-123",
+   "title": "123. Linear trend in carbon dioxide (XCO2) over Johannesburg, 2003–2014",
+   "fig": "Indicator: deseasonalised linear trend · Place: Johannesburg · Period: 2003-01 to 2014-12 (143 monthly means) · Value: +2.14 ppm/year (R²=0.983, standard error 0.023).",
+   "formula": "β = Σ(tᵢ−t̄)(aᵢ−ā) / Σ(tᵢ−t̄)² = +2.14 ppm/year, where aᵢ = xᵢ − the mean of the same calendar month, t̄ = 2008.96, and n = 143.",
+   "concl": "At this rate the column above Johannesburg gained about 23.49 ppm over 11 years, faster the global mean (+2.04 ppm/year), a difference of +0.10 ppm/year; R²=0.983 means the straight line explains most of the variance left after removing seasonality."
+  },
+  {
+   "id": "an-124",
+   "title": "124. Share of the grid that holds a CO2 retrieval",
+   "fig": "Indicator: share of valid cell-months in the grid · Place: whole globe · Period: 2003–2014 · Value: 81,123 of 2,592 cell-months (21.73%).",
+   "formula": "C = 81,123/2,592 = 21.73%, leaving 292,125 cell-months without a retrieval (fill value 1e20 in the file).",
+   "concl": "Under a quarter of the grid (21.7%) holds a retrieval, so every map here shows where the instrument actually looked; spatial comparisons must be read within those limits, not as a complete picture of the planet."
+  },
+  {
+   "id": "an-125",
+   "title": "125. Share of the grid that holds a methane retrieval",
+   "fig": "Indicator: share of valid methane cell-months · Place: whole globe · Period: 2003–2014 · Value: 126,270 of 2,592 (33.83%).",
+   "formula": "C = 126,270/2,592 = 33.83%; methane covers 1.56 times as much of the same grid as CO2.",
+   "concl": "Methane coverage is 33.8% against 21.7% for CO2, so the methane analyses here are better sampled spatially, while the CO2 analyses need more caution over polar and desert areas."
+  },
+  {
+   "id": "an-126",
+   "title": "126. Thinnest and richest month of carbon dioxide (XCO2) coverage",
+   "fig": "Indicator: valid cells in a single month · Place: whole globe · Months: 2014-12 and 2009-09 · Values: 273 and 838 cells out of 2592.",
+   "formula": "min/max over 144 months = 273 (2014-12) and 838 (2009-09), i.e. 10.5% and 32.3% of the grid.",
+   "concl": "Monthly coverage varies by a factor of 3.1 between the thinnest and richest month, which is why the global monthly mean wobbles by a fraction of the retrieval noise rather than by real atmospheric change."
+  },
+  {
+   "id": "an-127",
+   "title": "127. Thinnest and richest month of methane (XCH4) coverage",
+   "fig": "Indicator: valid cells in a single month · Place: whole globe · Months: 2008-12 and 2004-08 · Values: 298 and 1191 cells out of 2592.",
+   "formula": "min/max over 144 months = 298 (2008-12) and 1191 (2004-08), i.e. 11.5% and 45.9% of the grid.",
+   "concl": "Monthly coverage varies by a factor of 4.0 between the thinnest and richest month, which is why the global monthly mean wobbles by a fraction of the retrieval noise rather than by real atmospheric change."
+  },
+  {
+   "id": "an-128",
+   "title": "128. Latitude rows with no CO2 retrieval at all",
+   "fig": "Indicator: latitude rows with no valid retrieval in any month · Place: -87, -82, -72, -67, -62, 87 degrees · Period: 2003–2014 · Value: 6 of 36 rows.",
+   "formula": "The number of rows whose total valid cells = 0 is 6; the total valid cell count is 81,123.",
+   "concl": "So this app contains no CO2 analysis over Antarctica or south of 60°S, and any high-latitude reading refers to the available band only."
+  },
+  {
+   "id": "an-129",
+   "title": "129. Individual soundings behind each gas",
+   "fig": "Indicator: total individual soundings (nobs) summed over cells · Place: whole globe · Period: 2003–2014 · Values: 8,789,349 for CO2 and 27,156,450 for methane.",
+   "formula": "N = Σ nobs = 8,789,349 (CO2) and 27,156,450 (CH4); monthly totals range from 2,473 to 122,229 for CO2, with at most 1,937 soundings in one cell.",
+   "concl": "Methane has 3.09 times the soundings of CO2, which explains its wider coverage and its relatively larger standard error (7.59 ppb against 0.68 ppm)."
+  },
+  {
+   "id": "an-130",
+   "title": "130. Cells built on very few soundings in carbon dioxide (XCO2)",
+   "fig": "Indicator: cell-months with 1–5 individual soundings · Place: whole globe · Period: 2003–2014 · Value: 8,312 cell-months (10.25% of valid).",
+   "formula": "S = 8,312 / 81,123 = 10.25%; cells with exactly one sounding number 0.",
+   "concl": "About a fifth of valid cells (10.2%) rest on five soundings or fewer, and these are the cells that scatter most on the maps; the map is therefore a guide to the range, not a continuous field."
+  },
+  {
+   "id": "an-131",
+   "title": "131. Declared uncertainty of the carbon dioxide (XCO2) retrieval",
+   "fig": "Indicator: standard error of a monthly cell as supplied by the product · Place: whole globe · Period: 2003–2014 · Values: median 0.68 ppm, 90th percentile 1.24 ppm.",
+   "formula": "Median = 0.68 ppm, 90th percentile = 1.24 ppm, against a global series level of about 397.38 ppm.",
+   "concl": "Differences smaller than 0.68 ppm are not read as signal here; that threshold separates what can be said from what cannot, such as Egypt's offset from the global mean (+1.13 ppm)."
+  },
+  {
+   "id": "an-132",
+   "title": "132. Cells built on very few soundings in methane (XCH4)",
+   "fig": "Indicator: cell-months with 1–5 individual soundings · Place: whole globe · Period: 2003–2014 · Value: 4,632 cell-months (3.67% of valid).",
+   "formula": "S = 4,632 / 126,270 = 3.67%; cells with exactly one sounding number 0.",
+   "concl": "About a fifth of valid cells (3.7%) rest on five soundings or fewer, and these are the cells that scatter most on the maps; the map is therefore a guide to the range, not a continuous field."
+  },
+  {
+   "id": "an-133",
+   "title": "133. Declared uncertainty of the methane (XCH4) retrieval",
+   "fig": "Indicator: standard error of a monthly cell as supplied by the product · Place: whole globe · Period: 2003–2014 · Values: median 7.59 ppb, 90th percentile 11.60 ppb.",
+   "formula": "Median = 7.59 ppb, 90th percentile = 11.60 ppb, against a global series level of about 1,797.17 ppb.",
+   "concl": "Differences smaller than 7.59 ppb are not read as signal here; that threshold separates what can be said from what cannot, such as Egypt's offset from the global mean (+26.26 ppb)."
+  },
+  {
+   "id": "an-134",
+   "title": "134. File structure: grid, time and units",
+   "fig": "Indicator: grid and time dimensions and the unit of the values · Place: whole globe · Period: 2003-01 to 2014-12 · Value: 144 months × 36 latitudes × 72 longitudes, cells of 5°×5°.",
+   "formula": "144×36×72 = 373,248 cell-months; time is 'days since 1990-01-01' from 4763.5 to 9115.5; the file unit is '1' (mole fraction), multiplied by 10⁶ or 10⁹ to give ppm or ppb.",
+   "concl": "The ×10⁶ conversion gives 372.54–399.20 ppm for CO2 and 1,715.96–1,813.93 ppb for methane, values consistent with known atmospheric levels, which supports reading the unit as intended."
+  },
+  {
+   "id": "an-135",
+   "title": "135. Product status: superseded by a newer version",
+   "fig": "Indicator: publication status in the CEDA catalogue · Place: both product records · Value: 'Superseded' while downloads stay open.",
+   "formula": "The catalogue marks the record 'Superseded', and the README inside the folder says the data are 'marked as having been superseded by a newer version'; the files still download today.",
+   "concl": "Because the record is superseded, the numbers here describe CRDP3 (2003–2014) specifically; anyone publishing from them must name the version and DOI, not just the project."
+  },
+  {
+   "id": "an-136",
+   "title": "136. A source error: the CO2 README describes methane",
+   "fig": "Indicator: whether the README text matches the folder it sits in · Place: the obs4mips/crdp_3/CO2/v100 folder · Value: the text names XCH4 and the methane catalogue UUID.",
+   "formula": "The file's title line names 'column-average methane (XCH4)' and links catalogue UUID 586ae7b2… (the methane record) while sitting in the CO2 folder; the file in the methane folder carries the same text.",
+   "concl": "So a reader relying on the README alone could take the CO2 file for methane; the authoritative labels are inside the NetCDF files themselves (title = ESA GHG CCI XCO2 CRDP3), and those were used."
+  },
+  {
+   "id": "an-137",
+   "title": "137. Conflict between the README access note and the catalogue",
+   "fig": "Indicator: the README access line against the catalogue entry and an actual download · Place: the same two records · Value: README asks to contact the helpdesk, the catalogue calls the data public, and the download succeeded without an account.",
+   "formula": "The README says 'Please contact the CEDA helpdesk for access to these data'; the catalogue says 'Public data: access to these data is available to both registered and non-registered users'; and the download of 10.46 MB completed without authentication.",
+   "concl": "So the README's access note is stale or copied, and current access is open; that does not remove the attribution and licence terms, which are reproduced in full on the sources screen."
+  },
+  {
+   "id": "an-138",
+   "title": "138. Correlation between column CO2 and methane globally",
+   "fig": "Indicator: Pearson correlation of the two global monthly series · Place: whole globe · Period: 144 months · Value: r = 0.878.",
+   "formula": "r = Σ(xᵢ−x̄)(yᵢ−ȳ) / √(Σ(xᵢ−x̄)²·Σ(yᵢ−ȳ)²) = 0.878 over 144 monthly pairs.",
+   "concl": "r = 0.878 means about 77.1% of one series' variance is explained linearly by the other, mostly through the shared upward trend; so neither can substitute for the other when studying seasonality."
+  },
+  {
+   "id": "an-139",
+   "title": "139. Spatial correlation of the two gases in the first month (2003-01)",
+   "fig": "Indicator: Pearson correlation between the two gases over the same cells · Place: all grid cells · Month: 2003-01 · Value: r = 0.306.",
+   "formula": "r = 0.306 computed over cell pairs holding a valid retrieval for both gases in 2003-01.",
+   "concl": "r = 0.306 in 2003-01 means the two spatial patterns are only partly alike: CO2 is dominated by well-mixed air, while methane carries a stronger regional source imprint."
+  },
+  {
+   "id": "an-140",
+   "title": "140. Spatial correlation of the two gases in the last month (2014-12)",
+   "fig": "Indicator: Pearson correlation between the two gases over the same cells · Place: all grid cells · Month: 2014-12 · Value: r = 0.482.",
+   "formula": "r = 0.482 computed over cell pairs holding a valid retrieval for both gases in 2014-12.",
+   "concl": "r = 0.482 in 2014-12 means the two spatial patterns are only partly alike: CO2 is dominated by well-mixed air, while methane carries a stronger regional source imprint."
+  },
+  {
+   "id": "an-141",
+   "title": "141. Global CO2-to-methane ratio between 2003 and 2014",
+   "fig": "Indicator: ratio of the two global means · Place: whole globe · Years: 2003 and 2014 · Values: 0.2181 then 0.2211.",
+   "formula": "R = μ(CO2)/μ(CH4) = 374.19/1,715.96 = 0.2181 in 2003-01 and 397.38/1,797.17 = 0.2211 in 2014-12.",
+   "concl": "The ratio rose from 0.2181 to 0.2211, so CO2 grew relatively faster than methane over the period (1.40%), consistent with 2.04 ppm/year against 5.62 ppb/year."
+  },
+  {
+   "id": "an-142",
+   "title": "142. North–south difference in carbon dioxide (XCO2), 2014",
+   "fig": "Indicator: northern mid-latitudes minus southern mid-latitudes · Place: 30–60°N and 30–60°S · Year: 2014 · Value: +2.24 ppm (north 397.52, south 395.28).",
+   "formula": "Δ = μ(30–60°N) − μ(30–60°S) = 397.52 − 395.28 = +2.24 ppm for the full year 2014.",
+   "concl": "The north is +2.24 ppm higher, far above the median retrieval standard error (0.68 ppm), so the gas is not evenly mixed and the Northern Hemisphere is a net source over this period."
+  },
+  {
+   "id": "an-143",
+   "title": "143. North–south difference in methane (XCH4), 2014",
+   "fig": "Indicator: northern mid-latitudes minus southern mid-latitudes · Place: 30–60°N and 30–60°S · Year: 2014 · Value: +62.79 ppb (north 1,816.92, south 1,754.13).",
+   "formula": "Δ = μ(30–60°N) − μ(30–60°S) = 1,816.92 − 1,754.13 = +62.79 ppb for the full year 2014.",
+   "concl": "The north is +62.79 ppb higher, far above the median retrieval standard error (7.59 ppb), so the gas is not evenly mixed and the Northern Hemisphere is a net source over this period."
+  },
+  {
+   "id": "an-144",
+   "title": "144. How closely Egypt tracks the global mean",
+   "fig": "Indicator: Pearson correlation of Egypt's monthly mean with the global monthly mean · Place: Egypt · Period: 143 months · Value: r = 0.994.",
+   "formula": "r = 0.994 between the two monthly series (Egypt has 143 months, the globe 144, giving 143 pairs).",
+   "concl": "r = 0.994 with the global mean, so 98.9% of the variance of the Egyptian series is explained by the global mean; the average offset (+1.13 ppm) is the only separable local signal."
+  }
+ ],
+ "kpis": [
+  "397.38 ppmSelected month mean",
+  "+23.19 ppmChange since first month",
+  "+2.04 ppm/yrAnnual trend",
+  "10.5%Share of cells measured",
+  "May 2014Highest month"
+ ],
+ "count": 144,
+ "overviewKpis": [
+  "397.38 ppmSelected month mean",
+  "+23.19 ppmChange since first month",
+  "+2.04 ppm/yrAnnual trend",
+  "10.5%Share of cells measured",
+  "May 2014Highest month"
+ ],
+ "overviewCaption": "Selected month on the grid (72×36 cells, equirectangular) · Dec 2014"
+}

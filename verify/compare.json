@@ -1,0 +1,875 @@
+[
+ {
+  "card": "an-1",
+  "kind": "annual",
+  "gas": "xco2",
+  "place": "Egypt",
+  "expected": 374.8489468430064,
+  "printed_hit": true,
+  "title": "1. Annual mean carbon dioxide (XCO2) over Egypt, 2003"
+ },
+ {
+  "card": "an-2",
+  "kind": "annual",
+  "gas": "xco2",
+  "place": "Egypt",
+  "expected": 380.35989993923687,
+  "printed_hit": true,
+  "title": "2. Annual mean carbon dioxide (XCO2) over Egypt, 2006"
+ },
+ {
+  "card": "an-3",
+  "kind": "annual",
+  "gas": "xco2",
+  "place": "Egypt",
+  "expected": 386.88677586586215,
+  "printed_hit": true,
+  "title": "3. Annual mean carbon dioxide (XCO2) over Egypt, 2009"
+ },
+ {
+  "card": "an-4",
+  "kind": "annual",
+  "gas": "xco2",
+  "place": "Egypt",
+  "expected": 389.58125256705466,
+  "printed_hit": true,
+  "title": "4. Annual mean carbon dioxide (XCO2) over Egypt, 2010"
+ },
+ {
+  "card": "an-5",
+  "kind": "annual",
+  "gas": "xco2",
+  "place": "Egypt",
+  "expected": 393.5786013267844,
+  "printed_hit": true,
+  "title": "5. Annual mean carbon dioxide (XCO2) over Egypt, 2012"
+ },
+ {
+  "card": "an-6",
+  "kind": "annual",
+  "gas": "xco2",
+  "place": "Egypt",
+  "expected": 397.95200009148476,
+  "printed_hit": true,
+  "title": "6. Annual mean carbon dioxide (XCO2) over Egypt, 2014"
+ },
+ {
+  "card": "an-7",
+  "kind": "trend",
+  "gas": "xco2",
+  "place": "Egypt",
+  "expected": 2.1364560944855833,
+  "printed_hit": true,
+  "title": "7. Linear trend in carbon dioxide (XCO2) over Egypt, 2003\u20132014"
+ },
+ {
+  "card": "an-8",
+  "kind": "trend",
+  "gas": "xch4",
+  "place": "Egypt",
+  "expected": 4.871179246133236,
+  "printed_hit": true,
+  "title": "8. Linear trend in methane (XCH4) over Egypt, 2003\u20132014"
+ },
+ {
+  "card": "an-9",
+  "kind": "amplitude",
+  "gas": "xco2",
+  "place": "Egypt",
+  "expected": 5.544767044325397,
+  "printed_hit": true,
+  "title": "9. Seasonal cycle of carbon dioxide (XCO2) over Egypt"
+ },
+ {
+  "card": "an-10",
+  "kind": "amplitude",
+  "gas": "xch4",
+  "place": "Egypt",
+  "expected": 27.34791303335396,
+  "printed_hit": true,
+  "title": "10. Seasonal cycle of methane (XCH4) over Egypt"
+ },
+ {
+  "card": "an-18",
+  "kind": "annual",
+  "gas": "xco2",
+  "place": "Cairo",
+  "expected": 398.4036750793457,
+  "printed_hit": true,
+  "title": "18. Annual mean carbon dioxide (XCO2) over Cairo, 2014"
+ },
+ {
+  "card": "an-19",
+  "kind": "trend",
+  "gas": "xco2",
+  "place": "Cairo",
+  "expected": 2.0461107172340443,
+  "printed_hit": true,
+  "title": "19. Linear trend in carbon dioxide (XCO2) over Cairo, 2003\u20132014"
+ },
+ {
+  "card": "an-20",
+  "kind": "annual",
+  "gas": "xco2",
+  "place": "Nile Valley and Delta",
+  "expected": 398.02523301836135,
+  "printed_hit": true,
+  "title": "20. Annual mean carbon dioxide (XCO2) over Nile Valley and Delta, 2014"
+ },
+ {
+  "card": "an-21",
+  "kind": "annual",
+  "gas": "xco2",
+  "place": "Western Desert",
+  "expected": 397.49955806867473,
+  "printed_hit": true,
+  "title": "21. Annual mean carbon dioxide (XCO2) over Western Desert, 2014"
+ },
+ {
+  "card": "an-22",
+  "kind": "annual",
+  "gas": "xco2",
+  "place": "Upper Egypt",
+  "expected": 397.91710980733234,
+  "printed_hit": true,
+  "title": "22. Annual mean carbon dioxide (XCO2) over Upper Egypt, 2014"
+ },
+ {
+  "card": "an-24",
+  "kind": "annual",
+  "gas": "xco2",
+  "place": "Aswan",
+  "expected": 398.14012908935547,
+  "printed_hit": true,
+  "title": "24. Annual mean carbon dioxide (XCO2) over Aswan, 2014"
+ },
+ {
+  "card": "an-25",
+  "kind": "annual",
+  "gas": "xco2",
+  "place": "Egypt and immediate surroundings",
+  "expected": 398.1808061982038,
+  "printed_hit": true,
+  "title": "25. Annual mean carbon dioxide (XCO2) over Egypt and immediate surroun"
+ },
+ {
+  "card": "an-26",
+  "kind": "trend",
+  "gas": "xco2",
+  "place": "Arab region",
+  "expected": 2.057852332182114,
+  "printed_hit": true,
+  "title": "26. Linear trend in carbon dioxide (XCO2) over Arab region, 2003\u20132014"
+ },
+ {
+  "card": "an-27",
+  "kind": "trend",
+  "gas": "xch4",
+  "place": "Arab region",
+  "expected": 5.392829539016326,
+  "printed_hit": true,
+  "title": "27. Linear trend in methane (XCH4) over Arab region, 2003\u20132014"
+ },
+ {
+  "card": "an-28",
+  "kind": "amplitude",
+  "gas": "xco2",
+  "place": "Arab region",
+  "expected": 3.551957964062808,
+  "printed_hit": true,
+  "title": "28. Seasonal cycle of carbon dioxide (XCO2) over Arab region"
+ },
+ {
+  "card": "an-31",
+  "kind": "annual",
+  "gas": "xco2",
+  "place": "Arabian Peninsula",
+  "expected": 399.0900039791527,
+  "printed_hit": true,
+  "title": "31. Annual mean carbon dioxide (XCO2) over Arabian Peninsula, 2014"
+ },
+ {
+  "card": "an-32",
+  "kind": "trend",
+  "gas": "xco2",
+  "place": "Arabian Peninsula",
+  "expected": 2.0814781134330334,
+  "printed_hit": true,
+  "title": "32. Linear trend in carbon dioxide (XCO2) over Arabian Peninsula, 2003"
+ },
+ {
+  "card": "an-33",
+  "kind": "annual",
+  "gas": "xco2",
+  "place": "Gulf states",
+  "expected": 399.5475644005669,
+  "printed_hit": true,
+  "title": "33. Annual mean carbon dioxide (XCO2) over Gulf states, 2014"
+ },
+ {
+  "card": "an-34",
+  "kind": "trend",
+  "gas": "xco2",
+  "place": "Gulf states",
+  "expected": 1.992055040322192,
+  "printed_hit": true,
+  "title": "34. Linear trend in carbon dioxide (XCO2) over Gulf states, 2003\u20132014"
+ },
+ {
+  "card": "an-35",
+  "kind": "annual",
+  "gas": "xco2",
+  "place": "Mashreq",
+  "expected": 398.53309567769367,
+  "printed_hit": true,
+  "title": "35. Annual mean carbon dioxide (XCO2) over Mashreq, 2014"
+ },
+ {
+  "card": "an-36",
+  "kind": "trend",
+  "gas": "xco2",
+  "place": "Mashreq",
+  "expected": 2.040385144106791,
+  "printed_hit": true,
+  "title": "36. Linear trend in carbon dioxide (XCO2) over Mashreq, 2003\u20132014"
+ },
+ {
+  "card": "an-37",
+  "kind": "annual",
+  "gas": "xco2",
+  "place": "Maghreb",
+  "expected": 397.6050185947725,
+  "printed_hit": true,
+  "title": "37. Annual mean carbon dioxide (XCO2) over Maghreb, 2014"
+ },
+ {
+  "card": "an-38",
+  "kind": "trend",
+  "gas": "xco2",
+  "place": "Maghreb",
+  "expected": 2.0326403169108125,
+  "printed_hit": true,
+  "title": "38. Linear trend in carbon dioxide (XCO2) over Maghreb, 2003\u20132014"
+ },
+ {
+  "card": "an-39",
+  "kind": "annual",
+  "gas": "xco2",
+  "place": "Nile Basin",
+  "expected": 398.30387898515,
+  "printed_hit": true,
+  "title": "39. Annual mean carbon dioxide (XCO2) over Nile Basin, 2014"
+ },
+ {
+  "card": "an-40",
+  "kind": "trend",
+  "gas": "xco2",
+  "place": "Nile Basin",
+  "expected": 2.0986399830749893,
+  "printed_hit": true,
+  "title": "40. Linear trend in carbon dioxide (XCO2) over Nile Basin, 2003\u20132014"
+ },
+ {
+  "card": "an-41",
+  "kind": "annual",
+  "gas": "xco2",
+  "place": "Horn of Africa",
+  "expected": 398.4970728902515,
+  "printed_hit": true,
+  "title": "41. Annual mean carbon dioxide (XCO2) over Horn of Africa, 2014"
+ },
+ {
+  "card": "an-42",
+  "kind": "trend",
+  "gas": "xco2",
+  "place": "Horn of Africa",
+  "expected": 1.9855241038325178,
+  "printed_hit": true,
+  "title": "42. Linear trend in carbon dioxide (XCO2) over Horn of Africa, 2003\u201320"
+ },
+ {
+  "card": "an-43",
+  "kind": "annual",
+  "gas": "xco2",
+  "place": "Saudi Arabia",
+  "expected": 399.0073090321311,
+  "printed_hit": true,
+  "title": "43. Annual mean carbon dioxide (XCO2) over Saudi Arabia, 2014"
+ },
+ {
+  "card": "an-44",
+  "kind": "annual",
+  "gas": "xco2",
+  "place": "Iraq",
+  "expected": 398.31895383199054,
+  "printed_hit": true,
+  "title": "44. Annual mean carbon dioxide (XCO2) over Iraq, 2014"
+ },
+ {
+  "card": "an-45",
+  "kind": "annual",
+  "gas": "xco2",
+  "place": "United Arab Emirates",
+  "expected": 399.31465390054063,
+  "printed_hit": true,
+  "title": "45. Annual mean carbon dioxide (XCO2) over United Arab Emirates, 2014"
+ },
+ {
+  "card": "an-46",
+  "kind": "annual",
+  "gas": "xco2",
+  "place": "Yemen",
+  "expected": 398.6450623020981,
+  "printed_hit": true,
+  "title": "46. Annual mean carbon dioxide (XCO2) over Yemen, 2014"
+ },
+ {
+  "card": "an-47",
+  "kind": "annual",
+  "gas": "xco2",
+  "place": "Oman",
+  "expected": 399.1794337080141,
+  "printed_hit": true,
+  "title": "47. Annual mean carbon dioxide (XCO2) over Oman, 2014"
+ },
+ {
+  "card": "an-48",
+  "kind": "annual",
+  "gas": "xco2",
+  "place": "Kuwait",
+  "expected": 398.45254686143664,
+  "printed_hit": true,
+  "title": "48. Annual mean carbon dioxide (XCO2) over Kuwait, 2014"
+ },
+ {
+  "card": "an-49",
+  "kind": "annual",
+  "gas": "xco2",
+  "place": "Libya",
+  "expected": 398.20477847192274,
+  "printed_hit": true,
+  "title": "49. Annual mean carbon dioxide (XCO2) over Libya, 2014"
+ },
+ {
+  "card": "an-50",
+  "kind": "annual",
+  "gas": "xco2",
+  "place": "Algeria",
+  "expected": 398.0591904823047,
+  "printed_hit": true,
+  "title": "50. Annual mean carbon dioxide (XCO2) over Algeria, 2014"
+ },
+ {
+  "card": "an-51",
+  "kind": "annual",
+  "gas": "xco2",
+  "place": "Morocco",
+  "expected": 397.49412309778444,
+  "printed_hit": true,
+  "title": "51. Annual mean carbon dioxide (XCO2) over Morocco, 2014"
+ },
+ {
+  "card": "an-52",
+  "kind": "annual",
+  "gas": "xco2",
+  "place": "Tunisia",
+  "expected": 398.0298029581706,
+  "printed_hit": true,
+  "title": "52. Annual mean carbon dioxide (XCO2) over Tunisia, 2014"
+ },
+ {
+  "card": "an-53",
+  "kind": "annual",
+  "gas": "xco2",
+  "place": "Sudan",
+  "expected": 398.47390783195584,
+  "printed_hit": true,
+  "title": "53. Annual mean carbon dioxide (XCO2) over Sudan, 2014"
+ },
+ {
+  "card": "an-54",
+  "kind": "annual",
+  "gas": "xco2",
+  "place": "Somalia",
+  "expected": 397.7402273215,
+  "printed_hit": true,
+  "title": "54. Annual mean carbon dioxide (XCO2) over Somalia, 2014"
+ },
+ {
+  "card": "an-57",
+  "kind": "annual",
+  "gas": "xco2",
+  "place": "Turkey",
+  "expected": 397.8736823110869,
+  "printed_hit": true,
+  "title": "57. Annual mean carbon dioxide (XCO2) over Turkey, 2014"
+ },
+ {
+  "card": "an-58",
+  "kind": "annual",
+  "gas": "xco2",
+  "place": "Greece",
+  "expected": 397.0047233581543,
+  "printed_hit": true,
+  "title": "58. Annual mean carbon dioxide (XCO2) over Greece, 2014"
+ },
+ {
+  "card": "an-59",
+  "kind": "annual",
+  "gas": "xco2",
+  "place": "Chad",
+  "expected": 398.30959094505147,
+  "printed_hit": true,
+  "title": "59. Annual mean carbon dioxide (XCO2) over Chad, 2014"
+ },
+ {
+  "card": "an-60",
+  "kind": "annual",
+  "gas": "xco2",
+  "place": "Niger",
+  "expected": 398.40045049624206,
+  "printed_hit": true,
+  "title": "60. Annual mean carbon dioxide (XCO2) over Niger, 2014"
+ },
+ {
+  "card": "an-61",
+  "kind": "annual",
+  "gas": "xco2",
+  "place": "Ethiopia",
+  "expected": 399.3340782638267,
+  "printed_hit": true,
+  "title": "61. Annual mean carbon dioxide (XCO2) over Ethiopia, 2014"
+ },
+ {
+  "card": "an-62",
+  "kind": "annual",
+  "gas": "xco2",
+  "place": "Kenya",
+  "expected": 397.4438106652462,
+  "printed_hit": true,
+  "title": "62. Annual mean carbon dioxide (XCO2) over Kenya, 2014"
+ },
+ {
+  "card": "an-63",
+  "kind": "annual",
+  "gas": "xco2",
+  "place": "Nigeria",
+  "expected": 398.960068686628,
+  "printed_hit": true,
+  "title": "63. Annual mean carbon dioxide (XCO2) over Nigeria, 2014"
+ },
+ {
+  "card": "an-64",
+  "kind": "annual",
+  "gas": "xco2",
+  "place": "Whole globe",
+  "expected": 374.5817144764331,
+  "printed_hit": true,
+  "title": "64. Annual mean carbon dioxide (XCO2) over Whole globe, 2003"
+ },
+ {
+  "card": "an-65",
+  "kind": "annual",
+  "gas": "xco2",
+  "place": "Whole globe",
+  "expected": 380.1366174089057,
+  "printed_hit": true,
+  "title": "65. Annual mean carbon dioxide (XCO2) over Whole globe, 2006"
+ },
+ {
+  "card": "an-66",
+  "kind": "annual",
+  "gas": "xco2",
+  "place": "Whole globe",
+  "expected": 386.06339622479504,
+  "printed_hit": true,
+  "title": "66. Annual mean carbon dioxide (XCO2) over Whole globe, 2009"
+ },
+ {
+  "card": "an-67",
+  "kind": "annual",
+  "gas": "xco2",
+  "place": "Whole globe",
+  "expected": 392.3417088339056,
+  "printed_hit": true,
+  "title": "67. Annual mean carbon dioxide (XCO2) over Whole globe, 2012"
+ },
+ {
+  "card": "an-68",
+  "kind": "annual",
+  "gas": "xco2",
+  "place": "Whole globe",
+  "expected": 396.8236374173958,
+  "printed_hit": true,
+  "title": "68. Annual mean carbon dioxide (XCO2) over Whole globe, 2014"
+ },
+ {
+  "card": "an-69",
+  "kind": "trend",
+  "gas": "xco2",
+  "place": "Whole globe",
+  "expected": 2.035822447851061,
+  "printed_hit": true,
+  "title": "69. Linear trend in carbon dioxide (XCO2) over Whole globe, 2003\u20132014"
+ },
+ {
+  "card": "an-70",
+  "kind": "trend",
+  "gas": "xch4",
+  "place": "Whole globe",
+  "expected": 5.616339867692588,
+  "printed_hit": true,
+  "title": "70. Linear trend in methane (XCH4) over Whole globe, 2003\u20132014"
+ },
+ {
+  "card": "an-71",
+  "kind": "amplitude",
+  "gas": "xco2",
+  "place": "Whole globe",
+  "expected": 3.6566483463622035,
+  "printed_hit": true,
+  "title": "71. Seasonal cycle of carbon dioxide (XCO2) over Whole globe"
+ },
+ {
+  "card": "an-72",
+  "kind": "amplitude",
+  "gas": "xch4",
+  "place": "Whole globe",
+  "expected": 24.971539901303686,
+  "printed_hit": true,
+  "title": "72. Seasonal cycle of methane (XCH4) over Whole globe"
+ },
+ {
+  "card": "an-88",
+  "kind": "trend",
+  "gas": "xco2",
+  "place": "Africa",
+  "expected": 2.06519688835066,
+  "printed_hit": true,
+  "title": "88. Linear trend in carbon dioxide (XCO2) over Africa, 2003\u20132014"
+ },
+ {
+  "card": "an-89",
+  "kind": "trend",
+  "gas": "xco2",
+  "place": "Europe",
+  "expected": 2.074185011302036,
+  "printed_hit": true,
+  "title": "89. Linear trend in carbon dioxide (XCO2) over Europe, 2003\u20132014"
+ },
+ {
+  "card": "an-90",
+  "kind": "trend",
+  "gas": "xco2",
+  "place": "Asia",
+  "expected": 2.0366364201979175,
+  "printed_hit": true,
+  "title": "90. Linear trend in carbon dioxide (XCO2) over Asia, 2003\u20132014"
+ },
+ {
+  "card": "an-91",
+  "kind": "trend",
+  "gas": "xco2",
+  "place": "North America",
+  "expected": 2.082350178788638,
+  "printed_hit": true,
+  "title": "91. Linear trend in carbon dioxide (XCO2) over North America, 2003\u2013201"
+ },
+ {
+  "card": "an-92",
+  "kind": "trend",
+  "gas": "xco2",
+  "place": "South America",
+  "expected": 2.059159949555286,
+  "printed_hit": true,
+  "title": "92. Linear trend in carbon dioxide (XCO2) over South America, 2003\u2013201"
+ },
+ {
+  "card": "an-93",
+  "kind": "trend",
+  "gas": "xco2",
+  "place": "Oceania",
+  "expected": 1.9518916061742284,
+  "printed_hit": true,
+  "title": "93. Linear trend in carbon dioxide (XCO2) over Oceania, 2003\u20132014"
+ },
+ {
+  "card": "an-94",
+  "kind": "annual",
+  "gas": "xco2",
+  "place": "Tropics",
+  "expected": 396.84490756951817,
+  "printed_hit": true,
+  "title": "94. Annual mean carbon dioxide (XCO2) over Tropics, 2014"
+ },
+ {
+  "card": "an-95",
+  "kind": "annual",
+  "gas": "xco2",
+  "place": "Northern mid-latitudes",
+  "expected": 397.5244203193263,
+  "printed_hit": true,
+  "title": "95. Annual mean carbon dioxide (XCO2) over Northern mid-latitudes, 201"
+ },
+ {
+  "card": "an-96",
+  "kind": "annual",
+  "gas": "xco2",
+  "place": "Southern mid-latitudes",
+  "expected": 395.2822870696238,
+  "printed_hit": true,
+  "title": "96. Annual mean carbon dioxide (XCO2) over Southern mid-latitudes, 201"
+ },
+ {
+  "card": "an-97",
+  "kind": "annual",
+  "gas": "xco2",
+  "place": "Arctic",
+  "expected": 395.58007395114413,
+  "printed_hit": true,
+  "title": "97. Annual mean carbon dioxide (XCO2) over Arctic, 2014"
+ },
+ {
+  "card": "an-98",
+  "kind": "annual",
+  "gas": "xco2",
+  "place": "Northern Hemisphere",
+  "expected": 397.40029058873864,
+  "printed_hit": true,
+  "title": "98. Annual mean carbon dioxide (XCO2) over Northern Hemisphere, 2014"
+ },
+ {
+  "card": "an-99",
+  "kind": "annual",
+  "gas": "xco2",
+  "place": "Southern Hemisphere",
+  "expected": 395.8681716941205,
+  "printed_hit": true,
+  "title": "99. Annual mean carbon dioxide (XCO2) over Southern Hemisphere, 2014"
+ },
+ {
+  "card": "an-100",
+  "kind": "annual",
+  "gas": "xch4",
+  "place": "Antarctica",
+  "expected": 1677.7143696715575,
+  "printed_hit": true,
+  "title": "100. Annual mean methane (XCH4) over Antarctica, 2014"
+ },
+ {
+  "card": "an-101",
+  "kind": "annual",
+  "gas": "xco2",
+  "place": "Pacific Ocean",
+  "expected": 396.92972802952903,
+  "printed_hit": true,
+  "title": "101. Annual mean carbon dioxide (XCO2) over Pacific Ocean, 2014"
+ },
+ {
+  "card": "an-102",
+  "kind": "annual",
+  "gas": "xco2",
+  "place": "Atlantic Ocean",
+  "expected": 396.443061727866,
+  "printed_hit": true,
+  "title": "102. Annual mean carbon dioxide (XCO2) over Atlantic Ocean, 2014"
+ },
+ {
+  "card": "an-103",
+  "kind": "annual",
+  "gas": "xco2",
+  "place": "Indian Ocean",
+  "expected": 396.96761649763965,
+  "printed_hit": true,
+  "title": "103. Annual mean carbon dioxide (XCO2) over Indian Ocean, 2014"
+ },
+ {
+  "card": "an-104",
+  "kind": "annual",
+  "gas": "xco2",
+  "place": "Beijing",
+  "expected": 398.82810338338214,
+  "printed_hit": true,
+  "title": "104. Annual mean carbon dioxide (XCO2) over Beijing, 2014"
+ },
+ {
+  "card": "an-105",
+  "kind": "annual",
+  "gas": "xco2",
+  "place": "Delhi",
+  "expected": 398.5910675048828,
+  "printed_hit": true,
+  "title": "105. Annual mean carbon dioxide (XCO2) over Delhi, 2014"
+ },
+ {
+  "card": "an-106",
+  "kind": "annual",
+  "gas": "xco2",
+  "place": "Tokyo",
+  "expected": 398.69669257269965,
+  "printed_hit": true,
+  "title": "106. Annual mean carbon dioxide (XCO2) over Tokyo, 2014"
+ },
+ {
+  "card": "an-107",
+  "kind": "annual",
+  "gas": "xco2",
+  "place": "Jakarta",
+  "expected": 396.9032287597656,
+  "printed_hit": true,
+  "title": "107. Annual mean carbon dioxide (XCO2) over Jakarta, 2014"
+ },
+ {
+  "card": "an-108",
+  "kind": "annual",
+  "gas": "xco2",
+  "place": "Moscow",
+  "expected": 397.34548568725586,
+  "printed_hit": true,
+  "title": "108. Annual mean carbon dioxide (XCO2) over Moscow, 2014"
+ },
+ {
+  "card": "an-109",
+  "kind": "annual",
+  "gas": "xco2",
+  "place": "London",
+  "expected": 400.29286702473956,
+  "printed_hit": true,
+  "title": "109. Annual mean carbon dioxide (XCO2) over London, 2014"
+ },
+ {
+  "card": "an-110",
+  "kind": "annual",
+  "gas": "xco2",
+  "place": "Lagos",
+  "expected": 398.1211128234863,
+  "printed_hit": true,
+  "title": "110. Annual mean carbon dioxide (XCO2) over Lagos, 2014"
+ },
+ {
+  "card": "an-111",
+  "kind": "annual",
+  "gas": "xco2",
+  "place": "Nairobi",
+  "expected": 397.5687001546224,
+  "printed_hit": true,
+  "title": "111. Annual mean carbon dioxide (XCO2) over Nairobi, 2014"
+ },
+ {
+  "card": "an-112",
+  "kind": "annual",
+  "gas": "xco2",
+  "place": "Johannesburg",
+  "expected": 396.361103404652,
+  "printed_hit": true,
+  "title": "112. Annual mean carbon dioxide (XCO2) over Johannesburg, 2014"
+ },
+ {
+  "card": "an-113",
+  "kind": "annual",
+  "gas": "xco2",
+  "place": "Sao Paulo",
+  "expected": 395.60315322875977,
+  "printed_hit": true,
+  "title": "113. Annual mean carbon dioxide (XCO2) over Sao Paulo, 2014"
+ },
+ {
+  "card": "an-114",
+  "kind": "annual",
+  "gas": "xco2",
+  "place": "New York",
+  "expected": 400.4051940917969,
+  "printed_hit": true,
+  "title": "114. Annual mean carbon dioxide (XCO2) over New York, 2014"
+ },
+ {
+  "card": "an-115",
+  "kind": "annual",
+  "gas": "xco2",
+  "place": "Riyadh",
+  "expected": 398.45254686143664,
+  "printed_hit": true,
+  "title": "115. Annual mean carbon dioxide (XCO2) over Riyadh, 2014"
+ },
+ {
+  "card": "an-116",
+  "kind": "annual",
+  "gas": "xco2",
+  "place": "Dubai",
+  "expected": 399.9664667302912,
+  "printed_hit": true,
+  "title": "116. Annual mean carbon dioxide (XCO2) over Dubai, 2014"
+ },
+ {
+  "card": "an-117",
+  "kind": "annual",
+  "gas": "xco2",
+  "place": "Baghdad",
+  "expected": 398.50845794677736,
+  "printed_hit": true,
+  "title": "117. Annual mean carbon dioxide (XCO2) over Baghdad, 2014"
+ },
+ {
+  "card": "an-118",
+  "kind": "annual",
+  "gas": "xco2",
+  "place": "Mexico City",
+  "expected": 397.663272857666,
+  "printed_hit": true,
+  "title": "118. Annual mean carbon dioxide (XCO2) over Mexico City, 2014"
+ },
+ {
+  "card": "an-119",
+  "kind": "annual",
+  "gas": "xco2",
+  "place": "Sydney",
+  "expected": 394.73710462782117,
+  "printed_hit": true,
+  "title": "119. Annual mean carbon dioxide (XCO2) over Sydney, 2014"
+ },
+ {
+  "card": "an-120",
+  "kind": "trend",
+  "gas": "xco2",
+  "place": "Beijing",
+  "expected": 2.1015452472220058,
+  "printed_hit": true,
+  "title": "120. Linear trend in carbon dioxide (XCO2) over Beijing, 2003\u20132014"
+ },
+ {
+  "card": "an-121",
+  "kind": "trend",
+  "gas": "xco2",
+  "place": "Delhi",
+  "expected": 1.9957777709743552,
+  "printed_hit": true,
+  "title": "121. Linear trend in carbon dioxide (XCO2) over Delhi, 2003\u20132014"
+ },
+ {
+  "card": "an-122",
+  "kind": "trend",
+  "gas": "xco2",
+  "place": "Lagos",
+  "expected": 1.921300768458219,
+  "printed_hit": true,
+  "title": "122. Linear trend in carbon dioxide (XCO2) over Lagos, 2003\u20132014"
+ },
+ {
+  "card": "an-123",
+  "kind": "trend",
+  "gas": "xco2",
+  "place": "Johannesburg",
+  "expected": 2.1351341949311613,
+  "printed_hit": true,
+  "title": "123. Linear trend in carbon dioxide (XCO2) over Johannesburg, 2003\u2013201"
+ },
+ {
+  "card": "kpi",
+  "kind": "kpi",
+  "gas": "xco2",
+  "place": "GLOBE",
+  "expected": 397.38394974732404,
+  "printed_hit": true,
+  "title": "overview KPI 2014-12"
+ }
+]
