@@ -2,6 +2,9 @@
 
 ![لقطة من البرنامج / Screenshot](shots/overview-ar.png)
 
+**أسئلة يجيبها:** هل يرتفع التركيز فوق مصر أسرع من المتوسط؟ وأين تتركّز البؤر؟
+**Questions it answers:** Do concentrations over Egypt rise faster than the global mean, and where are the hotspots?
+
 
 ## بالعربية
 
@@ -78,3 +81,19 @@ A single offline HTML file that analyses column carbon dioxide (XCO2) and methan
 - Atmospheric growth is not separated from instrument changes except through the step test shown as its own analysis.
 
 **Attribution**: Reuter et al. (2016), doi:10.5285/3FAE8371-0CBB-4B21-9EA6-7A1FC293C4A2 (XCO2) and Buchwitz et al. (2016), doi:10.5285/C965E4AC-D2AF-4BAA-9E99-A234E9BA0193 (XCH4), Centre for Environmental Data Analysis. Use is covered by the ESA CCI GHG terms and conditions reproduced in full inside the app.
+
+## لينكس / Linux
+
+```bash
+bash run.sh
+# ثم افتح http://localhost:8000/index.html في المتصفح
+```
+
+نفس الخطوات من شِل: السكربت يبدأ سيرفر محلي على المنفذ 8000 (غيّره بـ `PORT=9000 bash run.sh`).
+
+```bash
+bash run.sh
+# then open http://localhost:8000/index.html in the browser
+```
+
+The same steps from a shell: the script starts a local server on port 8000 (change it with `PORT=9000 bash run.sh`).
